@@ -8077,6 +8077,147 @@
     ]
   },
   {
+    "description" : "どくぼうそう: もうどく×物理2倍",
+    "expected" : {
+      "allDamages" : [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        104
+      ],
+      "isImmune" : false,
+      "maxDamage" : 104,
+      "minDamage" : 88,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_toxic_boost_bad_poison_on",
+    "input" : {
+      "attacker" : {
+        "ability" : "Toxic Boost",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "badPoison",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "poison"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Toxic Boost"
+    ]
+  },
+  {
+    "description" : "どくぼうそう: やけどでは補正なし（やけど半減のみ）",
+    "expected" : {
+      "allDamages" : [
+        22,
+        22,
+        23,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26
+      ],
+      "isImmune" : false,
+      "maxDamage" : 26,
+      "minDamage" : 22,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_toxic_boost_burn_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Toxic Boost",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "burn",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "poison"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Toxic Boost",
+      "burn"
+    ]
+  },
+  {
     "description" : "どくぼうそう: 状態異常なしでは補正なし",
     "expected" : {
       "allDamages" : [
@@ -8146,29 +8287,29 @@
     ]
   },
   {
-    "description" : "どくぼうそう: 状態異常×物理1.5倍",
+    "description" : "どくぼうそう: どく×物理2倍",
     "expected" : {
       "allDamages" : [
-        67,
-        67,
-        68,
-        69,
-        70,
-        71,
-        71,
-        72,
-        73,
-        74,
-        75,
-        75,
-        76,
-        77,
-        78,
-        79
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        104
       ],
       "isImmune" : false,
-      "maxDamage" : 79,
-      "minDamage" : 67,
+      "maxDamage" : 104,
+      "minDamage" : 88,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_toxic_boost_on",
@@ -8206,6 +8347,76 @@
       },
       "move" : {
         "category" : "physical",
+        "power" : 100,
+        "type" : "poison"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Toxic Boost"
+    ]
+  },
+  {
+    "description" : "どくぼうそう: どくでも特殊技には乗らない",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_toxic_boost_special_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Toxic Boost",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "poison",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
         "power" : 100,
         "type" : "poison"
       }

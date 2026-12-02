@@ -18,7 +18,7 @@
     "name": "かそく",
     "nameEn": "Speed Boost",
     "effects": [],
-    "description": "ターン終わりに素早さが1段階上がる。"
+    "description": "ターン終わりに素早さが1段階上がる。交代で出てきたターンはすばやさが上がらない。"
   },
   {
     "id": 4,
@@ -109,7 +109,7 @@
     "name": "へんしょく",
     "nameEn": "Color Change",
     "effects": [],
-    "description": "相手から　受けた　技の　タイプに自分の　タイプが　変化　する。"
+    "description": "自分のタイプをダメージを受けた技のタイプと同じにする。"
   },
   {
     "id": 17,
@@ -123,7 +123,7 @@
     "name": "もらいび",
     "nameEn": "Flash Fire",
     "effects": [],
-    "description": "ほのおタイプの技が効かず、自分はもらいび状態になる。"
+    "description": "ほのおタイプの技が効かず、自分はほのお威力アップ状態になる。"
   },
   {
     "id": 19,
@@ -186,7 +186,7 @@
     "name": "ほうし",
     "nameEn": "Effect Spore",
     "effects": [],
-    "description": "接触技を受けると、30%の確率で相手をどく状態・まひ状態・ねむり状態のいずれかにする。"
+    "description": "接触技を受けると、30%の確率で相手をどく状態・まひ状態・ねむり状態のいずれかにする。くさタイプのポケモンには効かない。"
   },
   {
     "id": 28,
@@ -284,7 +284,7 @@
     "name": "みずのベール",
     "nameEn": "Water Veil",
     "effects": [],
-    "description": "水のベールを　身にまといやけど状態に　ならない。"
+    "description": "やけど状態にならない。"
   },
   {
     "id": 42,
@@ -445,7 +445,7 @@
     "name": "ヘドロえき",
     "nameEn": "Liquid Ooze",
     "effects": [],
-    "description": "HPを吸い収とる技を受けた時、相手を回復させずその分のダメージを与える。"
+    "description": "HPを吸いとる技を受けた時、相手を回復させずその分のダメージを与える。"
   },
   {
     "id": 65,
@@ -613,7 +613,7 @@
     "name": "ダウンロード",
     "nameEn": "Download",
     "effects": [],
-    "description": "相手の　防御と　特防を　くらべて低い　ほうの　能力に　あわせて自分の　攻撃か　特攻を　上げる。"
+    "description": "相手の防御と特防の数値を比べて、防御が高い場合は自分の特攻を、特防が高い場合は自分の攻撃を1段階上げる。"
   },
   {
     "id": 89,
@@ -781,7 +781,7 @@
     "name": "スロースタート",
     "nameEn": "Slow Start",
     "effects": [],
-    "description": "５ターンの　あいだ攻撃と　素早さが半分に　なる。"
+    "description": "登場したときから5ターンの間、攻撃と素早さが1/2になる。"
   },
   {
     "id": 113,
@@ -795,7 +795,7 @@
     "name": "よびみず",
     "nameEn": "Storm Drain",
     "effects": [],
-    "description": "みずタイプの　技を　自分に　よせつけダメージは　受けずに　特攻が　上がる。"
+    "description": "みずタイプの技を自分によせつける。その技は効かず特攻が1段階上がる。"
   },
   {
     "id": 115,
@@ -956,7 +956,7 @@
     "name": "どくぼうそう",
     "nameEn": "Toxic Boost",
     "effects": [],
-    "description": "どく状態に　なったとき物理技の　威力が　上がる。"
+    "description": "どく・もうどく状態の時、物理技の威力が2倍になる。"
   },
   {
     "id": 138,
@@ -1341,7 +1341,7 @@
     "name": "みずがため",
     "nameEn": "Water Compaction",
     "effects": [],
-    "description": "みずタイプの　技を　受けると防御が　ぐーんと　上がる。"
+    "description": "みずタイプの技のダメージを受けると防御が2段階上がる。"
   },
   {
     "id": 196,
@@ -1607,7 +1607,7 @@
     "name": "すじがねいり",
     "nameEn": "Stalwart",
     "effects": [],
-    "description": "技を引き受ける特性や技の影響を無視する。"
+    "description": "技を引き受ける特性や技の影響を無視する。相手のみがわりを無視して技を使うことができる。"
   },
   {
     "id": 243,
@@ -1712,14 +1712,14 @@
     "name": "トランジスタ",
     "nameEn": "Transistor",
     "effects": [],
-    "description": "でんきタイプの　技の威力が　上がる。"
+    "description": "でんきタイプの技の威力が1.3倍になる。"
   },
   {
     "id": 263,
     "name": "りゅうのあぎと",
     "nameEn": "Dragons Maw",
     "effects": [],
-    "description": "ドラゴンタイプの　技の威力が　上がる。"
+    "description": "ドラゴンタイプの技の威力が1.5倍になる。"
   },
   {
     "id": 264,
@@ -1817,7 +1817,7 @@
     "name": "しれいとう",
     "nameEn": "Commander",
     "effects": [],
-    "description": "登場したとき味方にヘイラッシャがいると口の中に入り指令を出す。ヘイラッシャの能力を2段階ずつ上昇する。"
+    "description": "登場した時、味方がヘイラッシャだとその口の中に入り、攻撃/防御/特攻/特防/素早さが2段階上げる。"
   },
   {
     "id": 280,
@@ -1922,7 +1922,7 @@
     "name": "きょうえん",
     "nameEn": "Costar",
     "effects": [],
-    "description": "登場したときに味方の能力変化をコピーする。"
+    "description": "登場した時、味方にかかっている能力変化を自分にもかける。"
   },
   {
     "id": 295,
@@ -2119,5 +2119,19 @@
     "nameEn": "Aura Guard",
     "effects": [],
     "description": "接触技で受けるダメージが半減する。"
+  },
+  {
+    "id": 210,
+    "name": "きずなへんげ",
+    "nameEn": "Battle Bond",
+    "effects": [],
+    "description": "攻撃で相手を倒すと、攻撃・特攻・素早さが1段階上昇する。1回の戦闘で1度しか発動しない。"
+  },
+  {
+    "id": 10020,
+    "name": "とくじょう",
+    "nameEn": "Tokujo",
+    "effects": [],
+    "description": "登場した時、特攻が1段階上がる。"
   }
 ]

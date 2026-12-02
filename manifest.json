@@ -1,26 +1,26 @@
 {
-  "version": 317,
-  "updatedAt": "2026-12-01T08:29:21.594160+00:00",
+  "version": 318,
+  "updatedAt": "2026-12-02T13:19:30.991956+00:00",
   "files": {
     "pokemon": {
-      "hash": "937eb5a62ef3b03d2e5b7d4b586b5a5cbd5e5b1f4f6bcdb7a8ea74123e221c99",
-      "size": 981775
+      "hash": "0d8493c18085f5480092f0e14e4701a8d5c6ee332ba0373a3c929894bd5b1638",
+      "size": 976218
     },
     "moves": {
-      "hash": "b87222c51988fda7552d0a4cb168ef55e2222c3790a285b318cdbd40bbab804e",
-      "size": 576526
+      "hash": "754220dbe058368b2048ad4ed5909d13e9681085436b7029a01701a8bf1c6bcb",
+      "size": 576401
     },
     "items": {
-      "hash": "5384f62ceda1d152d40e3cd01948e8ed26591cbf9905aa2dc0d591455405aed1",
-      "size": 27851
+      "hash": "1a081b52680df8af736c13a7b102b285fdf43cd7ea20f9bba4d878de84ca5517",
+      "size": 28122
     },
     "abilities": {
-      "hash": "7e895ecb195d39b04478e07d6864f0dc6bcbb71f41b3dbb47dc7474e555b03d7",
-      "size": 63795
+      "hash": "ceb2733503e11303a11dedd502713ebe2937ac9c9c4b408584cd82f73031954c",
+      "size": 64376
     },
     "regulations": {
-      "hash": "8a6fbc4377da08f0a86d72225582eb202b93efa20a46ad4ba2fa9a4f8dcdeafd",
-      "size": 10756
+      "hash": "4cf1fc9e62242c8b5e3e3113e9135440d7c78f122c28ffa469ca2242e0f9828b",
+      "size": 15024
     },
     "usage_stats": {
       "hash": "8cbe191e56726b721ca47d9d89410ffb07b756dac1ca27c053b32473ca2e87f0",

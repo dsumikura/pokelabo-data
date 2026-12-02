@@ -483,7 +483,7 @@
   },
   {
     "id": 1047,
-    "name": "ヒードランナイト",
+    "name": "ヒードラナイト",
     "nameEn": "heatran-mega",
     "effects": [],
     "sprite": "heatranite"
@@ -521,7 +521,7 @@
     "name": "ラティオスナイト",
     "nameEn": "latios-mega",
     "effects": [],
-    "sprite": "latiasite"
+    "sprite": "latiosite"
   },
   {
     "id": 1053,
@@ -1418,5 +1418,19 @@
     "nameEn": "Zoom Lens",
     "effects": [],
     "sprite": "zoom-lens"
+  },
+  {
+    "id": 577,
+    "name": "ビビリだま",
+    "nameEn": "Adrenaline Orb",
+    "effects": [],
+    "sprite": "adrenaline-orb"
+  },
+  {
+    "id": 578,
+    "name": "ものまねハーブ",
+    "nameEn": "Mirror Herb",
+    "effects": [],
+    "sprite": "mirror-herb"
   }
 ]
