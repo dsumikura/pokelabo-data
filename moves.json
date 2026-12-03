@@ -141,7 +141,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -998,7 +998,7 @@
     "pp": 35,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -1023,7 +1023,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -1050,7 +1050,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -1885,7 +1885,7 @@
     "pp": 25,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -2011,7 +2011,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -2212,7 +2212,7 @@
     "pp": 15,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3013,7 +3013,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3039,7 +3039,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3139,7 +3139,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3290,7 +3290,7 @@
     "pp": 15,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3519,7 +3519,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3597,7 +3597,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3848,7 +3848,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -3902,7 +3902,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -4990,7 +4990,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -5468,7 +5468,7 @@
     "pp": 15,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -5568,7 +5568,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -6321,7 +6321,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -7302,7 +7302,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -8337,7 +8337,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -8390,7 +8390,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -9148,7 +9148,7 @@
     "pp": 15,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -9173,7 +9173,7 @@
     "pp": 12,
     "priority": 2,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -9273,7 +9273,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -9423,7 +9423,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -9473,7 +9473,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -9524,7 +9524,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -10124,7 +10124,7 @@
     "pp": 16,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -10574,7 +10574,7 @@
     "pp": 20,
     "priority": 1,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -10749,7 +10749,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -11051,7 +11051,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -11101,7 +11101,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -11151,7 +11151,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -11252,7 +11252,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -11429,7 +11429,7 @@
     "pp": 15,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -13935,7 +13935,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -14011,7 +14011,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -14086,7 +14086,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -14413,7 +14413,7 @@
     "pp": 16,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -14540,7 +14540,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -14892,7 +14892,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15398,7 +15398,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15473,7 +15473,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15499,7 +15499,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15525,7 +15525,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15602,7 +15602,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15653,7 +15653,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15678,7 +15678,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15728,7 +15728,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15778,7 +15778,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15828,7 +15828,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15878,7 +15878,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15928,7 +15928,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -15978,7 +15978,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16028,7 +16028,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16078,7 +16078,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16128,7 +16128,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16178,7 +16178,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16228,7 +16228,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16278,7 +16278,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16328,7 +16328,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16378,7 +16378,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16428,7 +16428,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16478,7 +16478,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16528,7 +16528,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16678,7 +16678,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -16879,7 +16879,7 @@
     "pp": 40,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -17380,7 +17380,7 @@
     "pp": 8,
     "priority": -3,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -17507,7 +17507,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -17833,7 +17833,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -18309,7 +18309,7 @@
     "pp": 1,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -18586,7 +18586,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -18913,7 +18913,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19066,7 +19066,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19091,7 +19091,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19116,7 +19116,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19141,7 +19141,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19166,7 +19166,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19191,7 +19191,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19216,7 +19216,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19241,7 +19241,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19266,7 +19266,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19291,7 +19291,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19316,7 +19316,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19341,7 +19341,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19366,7 +19366,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19391,7 +19391,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19416,7 +19416,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19441,7 +19441,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19466,7 +19466,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19491,7 +19491,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19591,7 +19591,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19641,7 +19641,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19716,7 +19716,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19843,7 +19843,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -19993,7 +19993,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -20118,7 +20118,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -20373,7 +20373,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -20761,7 +20761,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -20989,7 +20989,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21064,7 +21064,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21139,7 +21139,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21239,7 +21239,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21517,7 +21517,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21567,7 +21567,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21767,7 +21767,7 @@
     "pp": 16,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -21918,7 +21918,7 @@
     "pp": 12,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22145,7 +22145,7 @@
     "pp": 5,
     "priority": 0,
     "flags": {
-      "isContact": false,
+      "isContact": true,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22495,7 +22495,7 @@
     "pp": 8,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22545,7 +22545,7 @@
     "pp": 20,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22570,7 +22570,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22595,7 +22595,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22620,7 +22620,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22645,7 +22645,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22670,7 +22670,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,
@@ -22770,7 +22770,7 @@
     "pp": 10,
     "priority": 0,
     "flags": {
-      "isContact": true,
+      "isContact": false,
       "isSound": false,
       "isPunch": false,
       "isBite": false,

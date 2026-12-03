@@ -1,14 +1,14 @@
 {
-  "version": 319,
-  "updatedAt": "2026-12-02T15:02:19.959584+00:00",
+  "version": 320,
+  "updatedAt": "2026-12-03T15:28:23.778745+00:00",
   "files": {
     "pokemon": {
       "hash": "0d8493c18085f5480092f0e14e4701a8d5c6ee332ba0373a3c929894bd5b1638",
       "size": 976218
     },
     "moves": {
-      "hash": "754220dbe058368b2048ad4ed5909d13e9681085436b7029a01701a8bf1c6bcb",
-      "size": 576401
+      "hash": "181428f2a85cb40d27c4a16304061705420fb99bc784c3d64b04ce9b7d171543",
+      "size": 576504
     },
     "items": {
       "hash": "1a081b52680df8af736c13a7b102b285fdf43cd7ea20f9bba4d878de84ca5517",
