@@ -25,7 +25,7 @@
       "name" : "abilities_attacker.json"
     },
     {
-      "caseCount" : 57,
+      "caseCount" : 64,
       "name" : "abilities_defender.json"
     },
     {
@@ -46,8 +46,8 @@
     }
   ],
   "generator" : {
-    "generatedAt" : "2026-12-02T13:41:55Z",
-    "sourceCommit" : "1ff426a"
+    "generatedAt" : "2026-12-03T15:28:13Z",
+    "sourceCommit" : "5158c15"
   },
   "schemaVersion" : 1
 }

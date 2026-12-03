@@ -5143,7 +5143,7 @@
     ]
   },
   {
-    "description" : "すてみ: 非接触技には乗らない",
+    "description" : "すてみ: 反動のない接触技には乗らない",
     "expected" : {
       "allDamages" : [
         67,
@@ -5202,6 +5202,9 @@
       },
       "move" : {
         "category" : "physical",
+        "flags" : {
+          "isContact" : true
+        },
         "power" : 100,
         "type" : "normal"
       }
@@ -5212,29 +5215,29 @@
     ]
   },
   {
-    "description" : "すてみ: 対象技（接触）1.2倍",
+    "description" : "すてみ: 反動技（フレアドライブ）1.2倍",
     "expected" : {
       "allDamages" : [
-        79,
-        81,
-        81,
-        82,
-        84,
-        84,
-        85,
-        85,
-        87,
-        88,
-        88,
-        90,
-        91,
-        91,
-        93,
-        94
+        53,
+        54,
+        54,
+        55,
+        56,
+        56,
+        57,
+        57,
+        58,
+        59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63
       ],
       "isImmune" : false,
-      "maxDamage" : 94,
-      "minDamage" : 79,
+      "maxDamage" : 63,
+      "minDamage" : 53,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_reckless_on",
@@ -5274,8 +5277,9 @@
         "flags" : {
           "isContact" : true
         },
+        "id" : 394,
         "power" : 100,
-        "type" : "normal"
+        "type" : "fire"
       }
     },
     "tags" : [
