@@ -1,535 +1,253 @@
 {
   "source": "",
-  "season": "M-8",
-  "generated_at": "2026-12-02T14:55:51+00:00",
+  "season": "M-9",
+  "generated_at": "2026-12-03T19:22:05+00:00",
   "top_ranking": {
     "single": [
-      "garchomp",
       "primarina",
-      "hippowdon",
-      "archaludon",
+      "garchomp",
       "golisopod",
-      "mimikyu",
-      "lucario",
-      "charizard",
-      "basculegion",
-      "salamence",
-      "meowscarada",
-      "gholdengo",
-      "corviknight",
-      "dragonite",
-      "baxcalibur",
-      "metagross",
+      "heatran",
+      "latios",
+      "archaludon",
       "rillaboom",
-      "gyarados",
-      "indeedee",
-      "glimmora",
-      "umbreon",
-      "cinderace",
-      "rotom-wash",
-      "blaziken",
-      "greninja",
-      "rotom-heat",
-      "gengar",
-      "raichu",
-      "kingambit",
-      "volcarona",
-      "sneasler",
-      "swampert",
-      "ninetales-alola",
-      "tyranitar",
-      "aegislash",
-      "hydreigon",
-      "pawmot",
-      "toxapex",
-      "clefable",
-      "staraptor",
+      "charizard",
+      "salamence",
+      "dragonite",
+      "dondozo",
+      "corviknight",
+      "hippowdon",
+      "metagross",
       "floette-eternal",
-      "slowking-galar",
-      "skeledirge",
+      "regieleki",
+      "gengar",
+      "mimikyu",
+      "gholdengo",
+      "lucario",
+      "greninja-battle-bond",
+      "sneasler",
+      "kingambit",
+      "gyarados",
       "starmie",
-      "samurott-hisui",
-      "scizor",
-      "blastoise",
-      "venusaur",
-      "ceruledge",
-      "delphox",
-      "scovillain",
-      "grimmsnarl",
-      "pelipper",
-      "excadrill",
-      "hatterene",
-      "goodra-hisui",
-      "sylveon",
-      "snorlax",
-      "mawile",
-      "dragapult",
-      "empoleon",
-      "ditto",
+      "basculegion",
+      "umbreon",
       "meganium",
-      "gardevoir",
-      "lopunny",
-      "vanilluxe",
-      "bellibolt",
-      "milotic",
-      "kleavor",
-      "banette",
-      "zoroark-hisui",
-      "mamoswine",
-      "espathra",
-      "skarmory",
-      "absol",
-      "sableye",
-      "victreebel",
-      "annihilape",
+      "latias",
+      "baxcalibur",
+      "ceruledge",
+      "tatsugiri-droopy",
+      "scizor",
+      "hydreigon",
+      "aegislash",
+      "swampert",
       "gallade",
-      "araquanid",
-      "politoed",
-      "whimsicott",
-      "polteageist",
-      "arcanine-hisui",
-      "kangaskhan",
-      "toucannon",
-      "froslass",
-      "armarouge",
-      "dragalge",
-      "scolipede",
-      "heracross",
-      "vivillon",
-      "houndstone",
-      "azumarill",
-      "inteleon",
-      "tinkaton",
-      "incineroar",
-      "maushold",
-      "sceptile",
-      "vaporeon",
-      "espeon",
-      "serperior",
-      "arboliva",
-      "chandelure",
-      "overqwil",
-      "slowbro-galar",
-      "slowbro",
-      "sinistcha",
-      "aggron",
-      "basculegion-female",
-      "orthworm",
-      "eelektross",
-      "altaria",
+      "meowscarada",
+      "ninetales-alola",
+      "mawile",
+      "cinderace",
+      "glimmora",
+      "rotom-heat",
+      "ditto",
+      "scovillain",
+      "clefable",
+      "tyranitar",
+      "blaziken",
       "gliscor",
-      "indeedee-female",
-      "persian-alola",
-      "sirfetchd",
-      "torkoal",
-      "tauros-paldea-blaze",
-      "heliolisk",
-      "diggersby",
-      "sharpedo",
-      "arcanine",
-      "slurpuff",
-      "weavile",
-      "toxtricity",
-      "pyroar",
-      "conkeldurr",
-      "hawlucha",
-      "glalie",
-      "emboar",
-      "slowking",
-      "alakazam",
-      "reuniclus",
-      "quaquaval",
-      "salazzle",
+      "rotom-wash",
+      "volcarona",
+      "greninja",
+      "raichu",
+      "venusaur",
+      "vanilluxe",
+      "dragapult",
+      "regidrago",
+      "pelipper",
+      "mamoswine",
+      "grimmsnarl",
+      "indeedee",
       "palafin",
-      "barbaracle",
-      "scrafty",
-      "infernape",
-      "kommo-o",
-      "decidueye-hisui",
-      "chimecho",
-      "grapploct",
-      "vileplume",
-      "feraligatr",
-      "aerodactyl",
-      "ampharos",
-      "jolteon",
-      "medicham",
-      "typhlosion-hisui",
-      "glaceon",
-      "lycanroc-dusk",
-      "beedrill",
-      "steelix",
-      "mudsdale",
-      "klefki",
-      "chesnaught",
-      "krookodile",
-      "pidgeot",
-      "toxtricity-low-key",
-      "noivern",
-      "talonflame",
-      "cofagrigus",
-      "runerigus",
-      "spiritomb",
-      "pinsir",
-      "malamar",
-      "houndoom",
-      "abomasnow",
-      "forretress",
-      "goodra",
-      "pincurchin",
-      "roserade",
-      "pikachu",
-      "emolga",
-      "ninetales",
-      "clawitzer",
-      "torterra",
-      "drampa",
-      "morpeko",
-      "manectric",
-      "rhyperior",
-      "crabominable",
-      "garganacl",
-      "audino",
+      "kangaskhan",
+      "azumarill",
+      "froslass",
+      "excadrill",
       "zoroark",
-      "machamp",
-      "typhlosion",
-      "aurorus",
-      "rotom-mow",
-      "bastiodon",
-      "tsareena",
-      "golurk",
-      "hydrapple",
-      "alcremie",
-      "sandaconda",
-      "arbok",
-      "ariados",
-      "rotom-fan",
-      "meowstic",
-      "flareon",
-      "avalugg-hisui",
-      "trevenant",
-      "avalugg",
-      "camerupt",
-      "leafeon",
-      "stunfisk",
-      "farigiraf",
-      "rotom-frost",
-      "pangoro",
-      "beartic",
-      "florges",
-      "liepard",
-      "luxray",
-      "tyrantrum",
-      "tauros-paldea-aqua",
-      "swalot",
-      "raichu-alola",
-      "falinks",
-      "toxicroak",
-      "furfrou",
-      "wigglytuff",
-      "musharna",
-      "mr-rime",
-      "mabosstiff",
-      "decidueye",
-      "squawkabilly",
-      "squawkabilly-yellow-plumage",
-      "gourgeist",
-      "rampardos",
-      "mr-mime",
-      "qwilfish",
-      "tauros",
-      "stunfisk-galar",
-      "wyrdeer",
-      "meowstic-female",
-      "dedenne",
-      "appletun",
-      "samurott",
-      "simipour",
-      "perrserker",
-      "lycanroc-midnight",
-      "simisear",
-      "garbodor",
-      "lycanroc",
-      "flapple",
-      "thievul",
-      "simisage",
-      "aromatisse",
-      "farfetchd",
-      "rotom",
-      "passimian",
-      "gogoat",
-      "oranguru",
-      "castform",
-      "persian",
-      "gourgeist-small",
-      "watchog",
-      "gourgeist-large",
-      "gourgeist-super",
-      "tauros-paldea-combat"
+      "cobalion",
+      "overqwil",
+      "sableye",
+      "regirock",
+      "lopunny",
+      "samurott-hisui",
+      "goodra-hisui",
+      "polteageist",
+      "orthworm",
+      "slowking-galar",
+      "zangoose",
+      "porygon-z",
+      "delphox",
+      "grafaiai",
+      "espathra",
+      "tatsugiri",
+      "terrakion",
+      "diggersby",
+      "toxapex",
+      "snorlax",
+      "politoed",
+      "milotic",
+      "absol",
+      "staraptor",
+      "dragalge",
+      "pawmot",
+      "victreebel",
+      "regice",
+      "regigigas",
+      "whimsicott",
+      "zoroark-hisui",
+      "pincurchin",
+      "kleavor",
+      "sinistcha",
+      "blastoise",
+      "tauros-paldea-blaze",
+      "skarmory",
+      "gardevoir",
+      "medicham",
+      "torkoal",
+      "banette",
+      "empoleon",
+      "emboar",
+      "conkeldurr",
+      "slurpuff",
+      "sylveon",
+      "araquanid",
+      "salazzle",
+      "hatterene",
+      "skeledirge",
+      "armarouge",
+      "bellibolt",
+      "flamigo",
+      "annihilape"
     ],
     "double": [
-      "garchomp",
       "primarina",
-      "hippowdon",
-      "archaludon",
+      "garchomp",
       "golisopod",
-      "mimikyu",
-      "lucario",
-      "charizard",
-      "basculegion",
-      "salamence",
-      "meowscarada",
-      "gholdengo",
-      "corviknight",
-      "dragonite",
-      "baxcalibur",
-      "metagross",
+      "heatran",
+      "latios",
+      "archaludon",
       "rillaboom",
-      "gyarados",
-      "indeedee",
-      "glimmora",
-      "umbreon",
-      "cinderace",
-      "rotom-wash",
-      "blaziken",
-      "greninja",
-      "rotom-heat",
-      "gengar",
-      "raichu",
-      "kingambit",
-      "volcarona",
-      "sneasler",
-      "swampert",
-      "ninetales-alola",
-      "tyranitar",
-      "aegislash",
-      "hydreigon",
-      "pawmot",
-      "toxapex",
-      "clefable",
-      "staraptor",
+      "charizard",
+      "salamence",
+      "dragonite",
+      "dondozo",
+      "corviknight",
+      "hippowdon",
+      "metagross",
       "floette-eternal",
-      "slowking-galar",
-      "skeledirge",
+      "regieleki",
+      "gengar",
+      "mimikyu",
+      "gholdengo",
+      "lucario",
+      "greninja-battle-bond",
+      "sneasler",
+      "kingambit",
+      "gyarados",
       "starmie",
-      "samurott-hisui",
-      "scizor",
-      "blastoise",
-      "venusaur",
-      "ceruledge",
-      "delphox",
-      "scovillain",
-      "grimmsnarl",
-      "pelipper",
-      "excadrill",
-      "hatterene",
-      "goodra-hisui",
-      "sylveon",
-      "snorlax",
-      "mawile",
-      "dragapult",
-      "empoleon",
-      "ditto",
+      "basculegion",
+      "umbreon",
       "meganium",
-      "gardevoir",
-      "lopunny",
-      "vanilluxe",
-      "bellibolt",
-      "milotic",
-      "kleavor",
-      "banette",
-      "zoroark-hisui",
-      "mamoswine",
-      "espathra",
-      "skarmory",
-      "absol",
-      "sableye",
-      "victreebel",
-      "annihilape",
+      "latias",
+      "baxcalibur",
+      "ceruledge",
+      "tatsugiri-droopy",
+      "scizor",
+      "hydreigon",
+      "aegislash",
+      "swampert",
       "gallade",
-      "araquanid",
-      "politoed",
-      "whimsicott",
-      "polteageist",
-      "arcanine-hisui",
-      "kangaskhan",
-      "toucannon",
-      "froslass",
-      "armarouge",
-      "dragalge",
-      "scolipede",
-      "heracross",
-      "vivillon",
-      "houndstone",
-      "azumarill",
-      "inteleon",
-      "tinkaton",
-      "incineroar",
-      "maushold",
-      "sceptile",
-      "vaporeon",
-      "espeon",
-      "serperior",
-      "arboliva",
-      "chandelure",
-      "overqwil",
-      "slowbro-galar",
-      "slowbro",
-      "sinistcha",
-      "aggron",
-      "basculegion-female",
-      "orthworm",
-      "eelektross",
-      "altaria",
+      "meowscarada",
+      "ninetales-alola",
+      "mawile",
+      "cinderace",
+      "glimmora",
+      "rotom-heat",
+      "ditto",
+      "scovillain",
+      "clefable",
+      "tyranitar",
+      "blaziken",
       "gliscor",
-      "indeedee-female",
-      "persian-alola",
-      "sirfetchd",
-      "torkoal",
-      "tauros-paldea-blaze",
-      "heliolisk",
-      "diggersby",
-      "sharpedo",
-      "arcanine",
-      "slurpuff",
-      "weavile",
-      "toxtricity",
-      "pyroar",
-      "conkeldurr",
-      "hawlucha",
-      "glalie",
-      "emboar",
-      "slowking",
-      "alakazam",
-      "reuniclus",
-      "quaquaval",
-      "salazzle",
+      "rotom-wash",
+      "volcarona",
+      "greninja",
+      "raichu",
+      "venusaur",
+      "vanilluxe",
+      "dragapult",
+      "regidrago",
+      "pelipper",
+      "mamoswine",
+      "grimmsnarl",
+      "indeedee",
       "palafin",
-      "barbaracle",
-      "scrafty",
-      "infernape",
-      "kommo-o",
-      "decidueye-hisui",
-      "chimecho",
-      "grapploct",
-      "vileplume",
-      "feraligatr",
-      "aerodactyl",
-      "ampharos",
-      "jolteon",
-      "medicham",
-      "typhlosion-hisui",
-      "glaceon",
-      "lycanroc-dusk",
-      "beedrill",
-      "steelix",
-      "mudsdale",
-      "klefki",
-      "chesnaught",
-      "krookodile",
-      "pidgeot",
-      "toxtricity-low-key",
-      "noivern",
-      "talonflame",
-      "cofagrigus",
-      "runerigus",
-      "spiritomb",
-      "pinsir",
-      "malamar",
-      "houndoom",
-      "abomasnow",
-      "forretress",
-      "goodra",
-      "pincurchin",
-      "roserade",
-      "pikachu",
-      "emolga",
-      "ninetales",
-      "clawitzer",
-      "torterra",
-      "drampa",
-      "morpeko",
-      "manectric",
-      "rhyperior",
-      "crabominable",
-      "garganacl",
-      "audino",
+      "kangaskhan",
+      "azumarill",
+      "froslass",
+      "excadrill",
       "zoroark",
-      "machamp",
-      "typhlosion",
-      "aurorus",
-      "rotom-mow",
-      "bastiodon",
-      "tsareena",
-      "golurk",
-      "hydrapple",
-      "alcremie",
-      "sandaconda",
-      "arbok",
-      "ariados",
-      "rotom-fan",
-      "meowstic",
-      "flareon",
-      "avalugg-hisui",
-      "trevenant",
-      "avalugg",
-      "camerupt",
-      "leafeon",
-      "stunfisk",
-      "farigiraf",
-      "rotom-frost",
-      "pangoro",
-      "beartic",
-      "florges",
-      "liepard",
-      "luxray",
-      "tyrantrum",
-      "tauros-paldea-aqua",
-      "swalot",
-      "raichu-alola",
-      "falinks",
-      "toxicroak",
-      "furfrou",
-      "wigglytuff",
-      "musharna",
-      "mr-rime",
-      "mabosstiff",
-      "decidueye",
-      "squawkabilly",
-      "squawkabilly-yellow-plumage",
-      "gourgeist",
-      "rampardos",
-      "mr-mime",
-      "qwilfish",
-      "tauros",
-      "stunfisk-galar",
-      "wyrdeer",
-      "meowstic-female",
-      "dedenne",
-      "appletun",
-      "samurott",
-      "simipour",
-      "perrserker",
-      "lycanroc-midnight",
-      "simisear",
-      "garbodor",
-      "lycanroc",
-      "flapple",
-      "thievul",
-      "simisage",
-      "aromatisse",
-      "farfetchd",
-      "rotom",
-      "passimian",
-      "gogoat",
-      "oranguru",
-      "castform",
-      "persian",
-      "gourgeist-small",
-      "watchog",
-      "gourgeist-large",
-      "gourgeist-super",
-      "tauros-paldea-combat"
+      "cobalion",
+      "overqwil",
+      "sableye",
+      "regirock",
+      "lopunny",
+      "samurott-hisui",
+      "goodra-hisui",
+      "polteageist",
+      "orthworm",
+      "slowking-galar",
+      "zangoose",
+      "porygon-z",
+      "delphox",
+      "grafaiai",
+      "espathra",
+      "tatsugiri",
+      "terrakion",
+      "diggersby",
+      "toxapex",
+      "snorlax",
+      "politoed",
+      "milotic",
+      "absol",
+      "staraptor",
+      "dragalge",
+      "pawmot",
+      "victreebel",
+      "regice",
+      "regigigas",
+      "whimsicott",
+      "zoroark-hisui",
+      "pincurchin",
+      "kleavor",
+      "sinistcha",
+      "blastoise",
+      "tauros-paldea-blaze",
+      "skarmory",
+      "gardevoir",
+      "medicham",
+      "torkoal",
+      "banette",
+      "empoleon",
+      "emboar",
+      "conkeldurr",
+      "slurpuff",
+      "sylveon",
+      "araquanid",
+      "salazzle",
+      "hatterene",
+      "skeledirge",
+      "armarouge",
+      "bellibolt",
+      "flamigo",
+      "annihilape"
     ]
   },
   "pokemon": {
@@ -92836,97 +92554,87 @@
             "spAttack": 32,
             "spDefense": 0,
             "speed": 32,
-            "pct": 46.3
+            "pct": 28.1
           },
           {
             "rank": 2,
-            "hp": 0,
+            "hp": 8,
             "attack": 0,
-            "defense": 2,
-            "spAttack": 32,
+            "defense": 11,
+            "spAttack": 21,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 9.3
+            "speed": 26,
+            "pct": 25.0
           },
           {
             "rank": 3,
-            "hp": 8,
+            "hp": 32,
             "attack": 0,
-            "defense": 7,
-            "spAttack": 25,
+            "defense": 9,
+            "spAttack": 0,
             "spDefense": 0,
-            "speed": 26,
-            "pct": 6.3
+            "speed": 25,
+            "pct": 15.6
           },
           {
             "rank": 4,
-            "hp": 0,
+            "hp": 30,
             "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 6.0
+            "defense": 21,
+            "spAttack": 15,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 9.4
           },
           {
             "rank": 5,
-            "hp": 8,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 0,
-            "speed": 26,
-            "pct": 3.6
-          },
-          {
-            "rank": 6,
-            "hp": 32,
+            "hp": 0,
             "attack": 0,
             "defense": 2,
             "spAttack": 32,
             "spDefense": 0,
-            "speed": 0,
-            "pct": 2.5
+            "speed": 32,
+            "pct": 6.3
           },
           {
-            "rank": 7,
+            "rank": 6,
             "hp": 24,
             "attack": 0,
             "defense": 10,
             "spAttack": 32,
             "spDefense": 0,
             "speed": 0,
-            "pct": 1.9
+            "pct": 6.3
+          },
+          {
+            "rank": 7,
+            "hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 3.1
           },
           {
             "rank": 8,
-            "hp": 0,
+            "hp": 1,
             "attack": 0,
             "defense": 0,
             "spAttack": 32,
             "spDefense": 0,
             "speed": 32,
-            "pct": 1.7
+            "pct": 3.1
           },
           {
             "rank": 9,
-            "hp": 12,
+            "hp": 32,
             "attack": 0,
-            "defense": 0,
+            "defense": 2,
             "spAttack": 32,
             "spDefense": 0,
-            "speed": 22,
-            "pct": 1.5
-          },
-          {
-            "rank": 10,
-            "hp": 0,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 29,
-            "spDefense": 5,
-            "speed": 32,
-            "pct": 1.3
+            "speed": 0,
+            "pct": 3.1
           }
         ]
       },
@@ -92940,97 +92648,87 @@
             "spAttack": 32,
             "spDefense": 0,
             "speed": 32,
-            "pct": 46.3
+            "pct": 28.1
           },
           {
             "rank": 2,
-            "hp": 0,
+            "hp": 8,
             "attack": 0,
-            "defense": 2,
-            "spAttack": 32,
+            "defense": 11,
+            "spAttack": 21,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 9.3
+            "speed": 26,
+            "pct": 25.0
           },
           {
             "rank": 3,
-            "hp": 8,
+            "hp": 32,
             "attack": 0,
-            "defense": 7,
-            "spAttack": 25,
+            "defense": 9,
+            "spAttack": 0,
             "spDefense": 0,
-            "speed": 26,
-            "pct": 6.3
+            "speed": 25,
+            "pct": 15.6
           },
           {
             "rank": 4,
-            "hp": 0,
+            "hp": 30,
             "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 6.0
+            "defense": 21,
+            "spAttack": 15,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 9.4
           },
           {
             "rank": 5,
-            "hp": 8,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 0,
-            "speed": 26,
-            "pct": 3.6
-          },
-          {
-            "rank": 6,
-            "hp": 32,
+            "hp": 0,
             "attack": 0,
             "defense": 2,
             "spAttack": 32,
             "spDefense": 0,
-            "speed": 0,
-            "pct": 2.5
+            "speed": 32,
+            "pct": 6.3
           },
           {
-            "rank": 7,
+            "rank": 6,
             "hp": 24,
             "attack": 0,
             "defense": 10,
             "spAttack": 32,
             "spDefense": 0,
             "speed": 0,
-            "pct": 1.9
+            "pct": 6.3
+          },
+          {
+            "rank": 7,
+            "hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 3.1
           },
           {
             "rank": 8,
-            "hp": 0,
+            "hp": 1,
             "attack": 0,
             "defense": 0,
             "spAttack": 32,
             "spDefense": 0,
             "speed": 32,
-            "pct": 1.7
+            "pct": 3.1
           },
           {
             "rank": 9,
-            "hp": 12,
+            "hp": 32,
             "attack": 0,
-            "defense": 0,
+            "defense": 2,
             "spAttack": 32,
             "spDefense": 0,
-            "speed": 22,
-            "pct": 1.5
-          },
-          {
-            "rank": 10,
-            "hp": 0,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 29,
-            "spDefense": 5,
-            "speed": 32,
-            "pct": 1.3
+            "speed": 0,
+            "pct": 3.1
           }
         ]
       }
@@ -93048,97 +92746,97 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 22.9
+            "pct": 23.8
           },
           {
             "rank": 2,
-            "hp": 2,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
+            "hp": 3,
+            "attack": 18,
+            "defense": 2,
+            "spAttack": 11,
             "spDefense": 0,
             "speed": 32,
-            "pct": 13.1
+            "pct": 12.5
           },
           {
             "rank": 3,
+            "hp": 27,
+            "attack": 25,
+            "defense": 5,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 9,
+            "pct": 7.5
+          },
+          {
+            "rank": 4,
             "hp": 1,
+            "attack": 30,
+            "defense": 0,
+            "spAttack": 15,
+            "spDefense": 0,
+            "speed": 20,
+            "pct": 6.3
+          },
+          {
+            "rank": 5,
+            "hp": 5,
             "attack": 0,
             "defense": 1,
             "spAttack": 32,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 3.2
+            "speed": 28,
+            "pct": 6.3
           },
           {
-            "rank": 4,
-            "hp": 2,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
+            "rank": 6,
+            "hp": 21,
+            "attack": 25,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 6,
+            "speed": 12,
+            "pct": 6.3
+          },
+          {
+            "rank": 7,
+            "hp": 25,
+            "attack": 25,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 15,
+            "pct": 6.3
+          },
+          {
+            "rank": 8,
+            "hp": 1,
+            "attack": 27,
+            "defense": 1,
+            "spAttack": 5,
             "spDefense": 0,
             "speed": 32,
-            "pct": 3.0
+            "pct": 5.0
           },
           {
-            "rank": 5,
+            "rank": 9,
             "hp": 1,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 1,
             "speed": 32,
-            "pct": 2.5
-          },
-          {
-            "rank": 6,
-            "hp": 1,
-            "attack": 19,
-            "defense": 0,
-            "spAttack": 14,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.4
-          },
-          {
-            "rank": 7,
-            "hp": 21,
-            "attack": 15,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 30,
-            "pct": 2.3
-          },
-          {
-            "rank": 8,
-            "hp": 0,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.5
-          },
-          {
-            "rank": 9,
-            "hp": 27,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 23,
-            "speed": 16,
-            "pct": 1.0
+            "pct": 5.0
           },
           {
             "rank": 10,
-            "hp": 0,
-            "attack": 32,
+            "hp": 21,
+            "attack": 25,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 1.0
+            "spDefense": 0,
+            "speed": 20,
+            "pct": 5.0
           }
         ]
       },
@@ -93152,97 +92850,97 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 22.9
+            "pct": 23.8
           },
           {
             "rank": 2,
-            "hp": 2,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
+            "hp": 3,
+            "attack": 18,
+            "defense": 2,
+            "spAttack": 11,
             "spDefense": 0,
             "speed": 32,
-            "pct": 13.1
+            "pct": 12.5
           },
           {
             "rank": 3,
+            "hp": 27,
+            "attack": 25,
+            "defense": 5,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 9,
+            "pct": 7.5
+          },
+          {
+            "rank": 4,
             "hp": 1,
+            "attack": 30,
+            "defense": 0,
+            "spAttack": 15,
+            "spDefense": 0,
+            "speed": 20,
+            "pct": 6.3
+          },
+          {
+            "rank": 5,
+            "hp": 5,
             "attack": 0,
             "defense": 1,
             "spAttack": 32,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 3.2
+            "speed": 28,
+            "pct": 6.3
           },
           {
-            "rank": 4,
-            "hp": 2,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
+            "rank": 6,
+            "hp": 21,
+            "attack": 25,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 6,
+            "speed": 12,
+            "pct": 6.3
+          },
+          {
+            "rank": 7,
+            "hp": 25,
+            "attack": 25,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 15,
+            "pct": 6.3
+          },
+          {
+            "rank": 8,
+            "hp": 1,
+            "attack": 27,
+            "defense": 1,
+            "spAttack": 5,
             "spDefense": 0,
             "speed": 32,
-            "pct": 3.0
+            "pct": 5.0
           },
           {
-            "rank": 5,
+            "rank": 9,
             "hp": 1,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 1,
             "speed": 32,
-            "pct": 2.5
-          },
-          {
-            "rank": 6,
-            "hp": 1,
-            "attack": 19,
-            "defense": 0,
-            "spAttack": 14,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.4
-          },
-          {
-            "rank": 7,
-            "hp": 21,
-            "attack": 15,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 30,
-            "pct": 2.3
-          },
-          {
-            "rank": 8,
-            "hp": 0,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.5
-          },
-          {
-            "rank": 9,
-            "hp": 27,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 23,
-            "speed": 16,
-            "pct": 1.0
+            "pct": 5.0
           },
           {
             "rank": 10,
-            "hp": 0,
-            "attack": 32,
+            "hp": 21,
+            "attack": 25,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 1.0
+            "spDefense": 0,
+            "speed": 20,
+            "pct": 5.0
           }
         ]
       }
@@ -93254,103 +92952,103 @@
         "ev_distributions": [
           {
             "rank": 1,
-            "hp": 32,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 21.3
-          },
-          {
-            "rank": 2,
             "hp": 31,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 3,
             "speed": 0,
-            "pct": 17.1
+            "pct": 30.7
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 21.6
           },
           {
             "rank": 3,
-            "hp": 32,
+            "hp": 2,
             "attack": 32,
-            "defense": 2,
+            "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 0,
-            "pct": 8.5
+            "speed": 32,
+            "pct": 10.5
           },
           {
             "rank": 4,
             "hp": 31,
-            "attack": 32,
-            "defense": 0,
+            "attack": 28,
+            "defense": 5,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 3,
-            "pct": 4.5
+            "speed": 0,
+            "pct": 6.5
           },
           {
             "rank": 5,
             "hp": 32,
-            "attack": 32,
+            "attack": 20,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
-            "speed": 2,
-            "pct": 4.2
+            "spDefense": 14,
+            "speed": 0,
+            "pct": 5.2
           },
           {
             "rank": 6,
+            "hp": 31,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 3.9
+          },
+          {
+            "rank": 7,
             "hp": 31,
             "attack": 32,
             "defense": 3,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 0,
-            "pct": 2.8
-          },
-          {
-            "rank": 7,
-            "hp": 29,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 5,
-            "pct": 1.7
+            "pct": 3.9
           },
           {
             "rank": 8,
-            "hp": 32,
+            "hp": 31,
             "attack": 32,
-            "defense": 1,
+            "defense": 2,
             "spAttack": 0,
-            "spDefense": 1,
-            "speed": 0,
-            "pct": 1.4
+            "spDefense": 0,
+            "speed": 1,
+            "pct": 3.3
           },
           {
             "rank": 9,
-            "hp": 15,
-            "attack": 20,
+            "hp": 25,
+            "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 31,
-            "pct": 1.2
+            "speed": 9,
+            "pct": 2.0
           },
           {
             "rank": 10,
             "hp": 31,
-            "attack": 30,
-            "defense": 5,
+            "attack": 32,
+            "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 1.1
+            "spDefense": 1,
+            "speed": 2,
+            "pct": 2.0
           }
         ]
       },
@@ -93358,103 +93056,103 @@
         "ev_distributions": [
           {
             "rank": 1,
-            "hp": 32,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 21.3
-          },
-          {
-            "rank": 2,
             "hp": 31,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 3,
             "speed": 0,
-            "pct": 17.1
+            "pct": 30.7
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 21.6
           },
           {
             "rank": 3,
-            "hp": 32,
+            "hp": 2,
             "attack": 32,
-            "defense": 2,
+            "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 0,
-            "pct": 8.5
+            "speed": 32,
+            "pct": 10.5
           },
           {
             "rank": 4,
             "hp": 31,
-            "attack": 32,
-            "defense": 0,
+            "attack": 28,
+            "defense": 5,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 3,
-            "pct": 4.5
+            "speed": 0,
+            "pct": 6.5
           },
           {
             "rank": 5,
             "hp": 32,
-            "attack": 32,
+            "attack": 20,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
-            "speed": 2,
-            "pct": 4.2
+            "spDefense": 14,
+            "speed": 0,
+            "pct": 5.2
           },
           {
             "rank": 6,
+            "hp": 31,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 3.9
+          },
+          {
+            "rank": 7,
             "hp": 31,
             "attack": 32,
             "defense": 3,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 0,
-            "pct": 2.8
-          },
-          {
-            "rank": 7,
-            "hp": 29,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 5,
-            "pct": 1.7
+            "pct": 3.9
           },
           {
             "rank": 8,
-            "hp": 32,
+            "hp": 31,
             "attack": 32,
-            "defense": 1,
+            "defense": 2,
             "spAttack": 0,
-            "spDefense": 1,
-            "speed": 0,
-            "pct": 1.4
+            "spDefense": 0,
+            "speed": 1,
+            "pct": 3.3
           },
           {
             "rank": 9,
-            "hp": 15,
-            "attack": 20,
+            "hp": 25,
+            "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 31,
-            "pct": 1.2
+            "speed": 9,
+            "pct": 2.0
           },
           {
             "rank": 10,
             "hp": 31,
-            "attack": 30,
-            "defense": 5,
+            "attack": 32,
+            "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 1.1
+            "spDefense": 1,
+            "speed": 2,
+            "pct": 2.0
           }
         ]
       }
@@ -93472,37 +93170,37 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 20.6
+            "pct": 22.2
           },
           {
             "rank": 2,
-            "hp": 2,
+            "hp": 31,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 15.4
+            "speed": 3,
+            "pct": 16.7
           },
           {
             "rank": 3,
-            "hp": 17,
+            "hp": 23,
             "attack": 32,
-            "defense": 0,
+            "defense": 1,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 17,
-            "pct": 11.5
+            "speed": 10,
+            "pct": 11.1
           },
           {
             "rank": 4,
-            "hp": 1,
+            "hp": 31,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 1,
-            "speed": 32,
-            "pct": 8.6
+            "spDefense": 3,
+            "speed": 0,
+            "pct": 11.1
           },
           {
             "rank": 5,
@@ -93512,57 +93210,57 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 2,
-            "pct": 3.7
+            "pct": 8.3
           },
           {
             "rank": 6,
-            "hp": 0,
+            "hp": 1,
             "attack": 32,
-            "defense": 2,
+            "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
+            "spDefense": 1,
             "speed": 32,
-            "pct": 2.5
+            "pct": 5.6
           },
           {
             "rank": 7,
-            "hp": 0,
+            "hp": 2,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 2,
+            "spDefense": 0,
             "speed": 32,
-            "pct": 2.2
+            "pct": 5.6
           },
           {
             "rank": 8,
-            "hp": 31,
+            "hp": 17,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 3,
-            "pct": 2.0
+            "speed": 17,
+            "pct": 5.6
           },
           {
             "rank": 9,
-            "hp": 32,
+            "hp": 9,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 1.9
+            "spDefense": 0,
+            "speed": 25,
+            "pct": 2.8
           },
           {
             "rank": 10,
-            "hp": 32,
+            "hp": 17,
             "attack": 32,
-            "defense": 2,
+            "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 1.8
+            "spDefense": 1,
+            "speed": 16,
+            "pct": 2.8
           }
         ]
       },
@@ -93576,37 +93274,37 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 20.6
+            "pct": 22.2
           },
           {
             "rank": 2,
-            "hp": 2,
+            "hp": 31,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 15.4
+            "speed": 3,
+            "pct": 16.7
           },
           {
             "rank": 3,
-            "hp": 17,
+            "hp": 23,
             "attack": 32,
-            "defense": 0,
+            "defense": 1,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 17,
-            "pct": 11.5
+            "speed": 10,
+            "pct": 11.1
           },
           {
             "rank": 4,
-            "hp": 1,
+            "hp": 31,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 1,
-            "speed": 32,
-            "pct": 8.6
+            "spDefense": 3,
+            "speed": 0,
+            "pct": 11.1
           },
           {
             "rank": 5,
@@ -93616,57 +93314,57 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 2,
-            "pct": 3.7
+            "pct": 8.3
           },
           {
             "rank": 6,
-            "hp": 0,
+            "hp": 1,
             "attack": 32,
-            "defense": 2,
+            "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
+            "spDefense": 1,
             "speed": 32,
-            "pct": 2.5
+            "pct": 5.6
           },
           {
             "rank": 7,
-            "hp": 0,
+            "hp": 2,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 2,
+            "spDefense": 0,
             "speed": 32,
-            "pct": 2.2
+            "pct": 5.6
           },
           {
             "rank": 8,
-            "hp": 31,
+            "hp": 17,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 3,
-            "pct": 2.0
+            "speed": 17,
+            "pct": 5.6
           },
           {
             "rank": 9,
-            "hp": 32,
+            "hp": 9,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 1.9
+            "spDefense": 0,
+            "speed": 25,
+            "pct": 2.8
           },
           {
             "rank": 10,
-            "hp": 32,
+            "hp": 17,
             "attack": 32,
-            "defense": 2,
+            "defense": 0,
             "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 1.8
+            "spDefense": 1,
+            "speed": 16,
+            "pct": 2.8
           }
         ]
       }
@@ -93684,7 +93382,7 @@
             "spAttack": 1,
             "spDefense": 0,
             "speed": 32,
-            "pct": 16.3
+            "pct": 32.7
           },
           {
             "rank": 2,
@@ -93694,87 +93392,87 @@
             "spAttack": 32,
             "spDefense": 0,
             "speed": 32,
-            "pct": 10.1
+            "pct": 19.2
           },
           {
             "rank": 3,
             "hp": 26,
             "attack": 0,
-            "defense": 7,
-            "spAttack": 1,
-            "spDefense": 0,
+            "defense": 0,
+            "spAttack": 6,
+            "spDefense": 2,
             "speed": 32,
-            "pct": 7.6
+            "pct": 15.4
           },
           {
             "rank": 4,
-            "hp": 22,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 15,
-            "spDefense": 0,
-            "speed": 29,
-            "pct": 3.7
-          },
-          {
-            "rank": 5,
-            "hp": 22,
-            "attack": 0,
-            "defense": 2,
-            "spAttack": 10,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.7
-          },
-          {
-            "rank": 6,
-            "hp": 24,
-            "attack": 0,
-            "defense": 10,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.5
-          },
-          {
-            "rank": 7,
-            "hp": 14,
-            "attack": 0,
-            "defense": 19,
-            "spAttack": 1,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.7
-          },
-          {
-            "rank": 8,
             "hp": 26,
             "attack": 0,
             "defense": 3,
-            "spAttack": 32,
+            "spAttack": 5,
             "spDefense": 0,
-            "speed": 5,
-            "pct": 1.6
+            "speed": 32,
+            "pct": 7.7
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.8
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 11,
+            "spAttack": 5,
+            "spDefense": 0,
+            "speed": 18,
+            "pct": 3.8
+          },
+          {
+            "rank": 7,
+            "hp": 32,
+            "attack": 0,
+            "defense": 15,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 19,
+            "pct": 3.8
+          },
+          {
+            "rank": 8,
+            "hp": 18,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 10,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 1.9
           },
           {
             "rank": 9,
-            "hp": 24,
-            "attack": 0,
-            "defense": 9,
-            "spAttack": 1,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.4
-          },
-          {
-            "rank": 10,
             "hp": 18,
             "attack": 0,
             "defense": 15,
             "spAttack": 1,
             "spDefense": 0,
             "speed": 32,
-            "pct": 1.3
+            "pct": 1.9
+          },
+          {
+            "rank": 10,
+            "hp": 26,
+            "attack": 0,
+            "defense": 3,
+            "spAttack": 4,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 1.9
           }
         ]
       },
@@ -93788,7 +93486,7 @@
             "spAttack": 1,
             "spDefense": 0,
             "speed": 32,
-            "pct": 16.3
+            "pct": 32.7
           },
           {
             "rank": 2,
@@ -93798,87 +93496,87 @@
             "spAttack": 32,
             "spDefense": 0,
             "speed": 32,
-            "pct": 10.1
+            "pct": 19.2
           },
           {
             "rank": 3,
             "hp": 26,
             "attack": 0,
-            "defense": 7,
-            "spAttack": 1,
-            "spDefense": 0,
+            "defense": 0,
+            "spAttack": 6,
+            "spDefense": 2,
             "speed": 32,
-            "pct": 7.6
+            "pct": 15.4
           },
           {
             "rank": 4,
-            "hp": 22,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 15,
-            "spDefense": 0,
-            "speed": 29,
-            "pct": 3.7
-          },
-          {
-            "rank": 5,
-            "hp": 22,
-            "attack": 0,
-            "defense": 2,
-            "spAttack": 10,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.7
-          },
-          {
-            "rank": 6,
-            "hp": 24,
-            "attack": 0,
-            "defense": 10,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.5
-          },
-          {
-            "rank": 7,
-            "hp": 14,
-            "attack": 0,
-            "defense": 19,
-            "spAttack": 1,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.7
-          },
-          {
-            "rank": 8,
             "hp": 26,
             "attack": 0,
             "defense": 3,
-            "spAttack": 32,
+            "spAttack": 5,
             "spDefense": 0,
-            "speed": 5,
-            "pct": 1.6
+            "speed": 32,
+            "pct": 7.7
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.8
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 11,
+            "spAttack": 5,
+            "spDefense": 0,
+            "speed": 18,
+            "pct": 3.8
+          },
+          {
+            "rank": 7,
+            "hp": 32,
+            "attack": 0,
+            "defense": 15,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 19,
+            "pct": 3.8
+          },
+          {
+            "rank": 8,
+            "hp": 18,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 10,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 1.9
           },
           {
             "rank": 9,
-            "hp": 24,
-            "attack": 0,
-            "defense": 9,
-            "spAttack": 1,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.4
-          },
-          {
-            "rank": 10,
             "hp": 18,
             "attack": 0,
             "defense": 15,
             "spAttack": 1,
             "spDefense": 0,
             "speed": 32,
-            "pct": 1.3
+            "pct": 1.9
+          },
+          {
+            "rank": 10,
+            "hp": 26,
+            "attack": 0,
+            "defense": 3,
+            "spAttack": 4,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 1.9
           }
         ]
       }
@@ -95376,101 +95074,11 @@
             "rank": 1,
             "hp": 32,
             "attack": 0,
-            "defense": 32,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 26.4
-          },
-          {
-            "rank": 2,
-            "hp": 32,
-            "attack": 0,
             "defense": 2,
             "spAttack": 32,
             "spDefense": 0,
             "speed": 0,
-            "pct": 12.2
-          },
-          {
-            "rank": 3,
-            "hp": 32,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 9.9
-          },
-          {
-            "rank": 4,
-            "hp": 32,
-            "attack": 2,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 3.5
-          },
-          {
-            "rank": 5,
-            "hp": 32,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 3.4
-          },
-          {
-            "rank": 6,
-            "hp": 32,
-            "attack": 0,
-            "defense": 32,
-            "spAttack": 2,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 3.1
-          },
-          {
-            "rank": 7,
-            "hp": 2,
-            "attack": 0,
-            "defense": 32,
-            "spAttack": 32,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 2.5
-          },
-          {
-            "rank": 8,
-            "hp": 0,
-            "attack": 0,
-            "defense": 32,
-            "spAttack": 32,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 2.4
-          },
-          {
-            "rank": 9,
-            "hp": 32,
-            "attack": 0,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 32,
-            "speed": 0,
-            "pct": 1.6
-          },
-          {
-            "rank": 10,
-            "hp": 32,
-            "attack": 0,
-            "defense": 12,
-            "spAttack": 0,
-            "spDefense": 22,
-            "speed": 0,
-            "pct": 1.5
+            "pct": 100.0
           }
         ]
       },
@@ -95480,101 +95088,11 @@
             "rank": 1,
             "hp": 32,
             "attack": 0,
-            "defense": 32,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 26.4
-          },
-          {
-            "rank": 2,
-            "hp": 32,
-            "attack": 0,
             "defense": 2,
             "spAttack": 32,
             "spDefense": 0,
             "speed": 0,
-            "pct": 12.2
-          },
-          {
-            "rank": 3,
-            "hp": 32,
-            "attack": 0,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 9.9
-          },
-          {
-            "rank": 4,
-            "hp": 32,
-            "attack": 2,
-            "defense": 0,
-            "spAttack": 32,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 3.5
-          },
-          {
-            "rank": 5,
-            "hp": 32,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 3.4
-          },
-          {
-            "rank": 6,
-            "hp": 32,
-            "attack": 0,
-            "defense": 32,
-            "spAttack": 2,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 3.1
-          },
-          {
-            "rank": 7,
-            "hp": 2,
-            "attack": 0,
-            "defense": 32,
-            "spAttack": 32,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 2.5
-          },
-          {
-            "rank": 8,
-            "hp": 0,
-            "attack": 0,
-            "defense": 32,
-            "spAttack": 32,
-            "spDefense": 2,
-            "speed": 0,
-            "pct": 2.4
-          },
-          {
-            "rank": 9,
-            "hp": 32,
-            "attack": 0,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 32,
-            "speed": 0,
-            "pct": 1.6
-          },
-          {
-            "rank": 10,
-            "hp": 32,
-            "attack": 0,
-            "defense": 12,
-            "spAttack": 0,
-            "spDefense": 22,
-            "speed": 0,
-            "pct": 1.5
+            "pct": 100.0
           }
         ]
       }
@@ -98136,97 +97654,97 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 2,
-            "pct": 25.4
+            "pct": 14.1
           },
           {
             "rank": 2,
-            "hp": 20,
-            "attack": 32,
-            "defense": 4,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 10,
-            "pct": 12.1
-          },
-          {
-            "rank": 3,
-            "hp": 32,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 6.6
-          },
-          {
-            "rank": 4,
             "hp": 32,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 2,
             "speed": 0,
-            "pct": 6.0
+            "pct": 14.1
           },
           {
-            "rank": 5,
-            "hp": 2,
+            "rank": 3,
+            "hp": 20,
             "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 4.8
-          },
-          {
-            "rank": 6,
-            "hp": 18,
-            "attack": 32,
-            "defense": 7,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 9,
-            "pct": 2.6
-          },
-          {
-            "rank": 7,
-            "hp": 24,
-            "attack": 32,
-            "defense": 0,
+            "defense": 4,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 10,
-            "pct": 1.6
+            "pct": 9.9
           },
           {
-            "rank": 8,
-            "hp": 24,
+            "rank": 4,
+            "hp": 20,
             "attack": 32,
+            "defense": 4,
+            "spAttack": 0,
+            "spDefense": 10,
+            "speed": 0,
+            "pct": 9.9
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 8.5
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 5,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 1,
-            "speed": 9,
-            "pct": 1.5
+            "spDefense": 29,
+            "speed": 0,
+            "pct": 5.6
           },
           {
-            "rank": 9,
+            "rank": 7,
             "hp": 32,
             "attack": 32,
             "defense": 1,
             "spAttack": 0,
             "spDefense": 1,
             "speed": 0,
-            "pct": 1.4
+            "pct": 5.6
           },
           {
-            "rank": 10,
-            "hp": 32,
-            "attack": 31,
+            "rank": 8,
+            "hp": 20,
+            "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 3,
-            "pct": 1.1
+            "speed": 14,
+            "pct": 4.2
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 25,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 9,
+            "speed": 0,
+            "pct": 4.2
+          },
+          {
+            "rank": 10,
+            "hp": 0,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.8
           }
         ]
       },
@@ -98240,97 +97758,97 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 2,
-            "pct": 25.4
+            "pct": 14.1
           },
           {
             "rank": 2,
-            "hp": 20,
-            "attack": 32,
-            "defense": 4,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 10,
-            "pct": 12.1
-          },
-          {
-            "rank": 3,
-            "hp": 32,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 0,
-            "pct": 6.6
-          },
-          {
-            "rank": 4,
             "hp": 32,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 2,
             "speed": 0,
-            "pct": 6.0
+            "pct": 14.1
           },
           {
-            "rank": 5,
-            "hp": 2,
+            "rank": 3,
+            "hp": 20,
             "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 4.8
-          },
-          {
-            "rank": 6,
-            "hp": 18,
-            "attack": 32,
-            "defense": 7,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 9,
-            "pct": 2.6
-          },
-          {
-            "rank": 7,
-            "hp": 24,
-            "attack": 32,
-            "defense": 0,
+            "defense": 4,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 10,
-            "pct": 1.6
+            "pct": 9.9
           },
           {
-            "rank": 8,
-            "hp": 24,
+            "rank": 4,
+            "hp": 20,
             "attack": 32,
+            "defense": 4,
+            "spAttack": 0,
+            "spDefense": 10,
+            "speed": 0,
+            "pct": 9.9
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 8.5
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 5,
             "defense": 0,
             "spAttack": 0,
-            "spDefense": 1,
-            "speed": 9,
-            "pct": 1.5
+            "spDefense": 29,
+            "speed": 0,
+            "pct": 5.6
           },
           {
-            "rank": 9,
+            "rank": 7,
             "hp": 32,
             "attack": 32,
             "defense": 1,
             "spAttack": 0,
             "spDefense": 1,
             "speed": 0,
-            "pct": 1.4
+            "pct": 5.6
           },
           {
-            "rank": 10,
-            "hp": 32,
-            "attack": 31,
+            "rank": 8,
+            "hp": 20,
+            "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 3,
-            "pct": 1.1
+            "speed": 14,
+            "pct": 4.2
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 25,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 9,
+            "speed": 0,
+            "pct": 4.2
+          },
+          {
+            "rank": 10,
+            "hp": 0,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.8
           }
         ]
       }
@@ -98348,97 +97866,17 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 76.1
+            "pct": 57.1
           },
           {
             "rank": 2,
-            "hp": 0,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 4.3
-          },
-          {
-            "rank": 3,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 2.0
-          },
-          {
-            "rank": 4,
-            "hp": 20,
-            "attack": 22,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 24,
-            "pct": 1.8
-          },
-          {
-            "rank": 5,
-            "hp": 0,
-            "attack": 32,
-            "defense": 1,
-            "spAttack": 0,
-            "spDefense": 1,
-            "speed": 32,
-            "pct": 1.4
-          },
-          {
-            "rank": 6,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.0
-          },
-          {
-            "rank": 7,
-            "hp": 4,
-            "attack": 17,
-            "defense": 13,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 0.9
-          },
-          {
-            "rank": 8,
-            "hp": 6,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 28,
-            "pct": 0.8
-          },
-          {
-            "rank": 9,
-            "hp": 4,
-            "attack": 32,
-            "defense": 7,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 23,
-            "pct": 0.7
-          },
-          {
-            "rank": 10,
             "hp": 10,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 24,
-            "pct": 0.6
+            "pct": 42.9
           }
         ]
       },
@@ -98452,97 +97890,17 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 76.1
+            "pct": 57.1
           },
           {
             "rank": 2,
-            "hp": 0,
-            "attack": 32,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 4.3
-          },
-          {
-            "rank": 3,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 2.0
-          },
-          {
-            "rank": 4,
-            "hp": 20,
-            "attack": 22,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 24,
-            "pct": 1.8
-          },
-          {
-            "rank": 5,
-            "hp": 0,
-            "attack": 32,
-            "defense": 1,
-            "spAttack": 0,
-            "spDefense": 1,
-            "speed": 32,
-            "pct": 1.4
-          },
-          {
-            "rank": 6,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 1.0
-          },
-          {
-            "rank": 7,
-            "hp": 4,
-            "attack": 17,
-            "defense": 13,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 0.9
-          },
-          {
-            "rank": 8,
-            "hp": 6,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 28,
-            "pct": 0.8
-          },
-          {
-            "rank": 9,
-            "hp": 4,
-            "attack": 32,
-            "defense": 7,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 23,
-            "pct": 0.7
-          },
-          {
-            "rank": 10,
             "hp": 10,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 24,
-            "pct": 0.6
+            "pct": 42.9
           }
         ]
       }
@@ -98560,7 +97918,7 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 69.1
+            "pct": 92.3
           },
           {
             "rank": 2,
@@ -98570,87 +97928,17 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 12.2
+            "pct": 3.8
           },
           {
             "rank": 3,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 4.3
-          },
-          {
-            "rank": 4,
             "hp": 2,
             "attack": 0,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 32,
             "speed": 32,
-            "pct": 3.2
-          },
-          {
-            "rank": 5,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 2.2
-          },
-          {
-            "rank": 6,
-            "hp": 0,
-            "attack": 32,
-            "defense": 1,
-            "spAttack": 0,
-            "spDefense": 1,
-            "speed": 32,
-            "pct": 1.3
-          },
-          {
-            "rank": 7,
-            "hp": 1,
-            "attack": 32,
-            "defense": 1,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 0.6
-          },
-          {
-            "rank": 8,
-            "hp": 32,
-            "attack": 0,
-            "defense": 2,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 0.4
-          },
-          {
-            "rank": 9,
-            "hp": 32,
-            "attack": 2,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 0.4
-          },
-          {
-            "rank": 10,
-            "hp": 4,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 30,
-            "pct": 0.4
+            "pct": 3.8
           }
         ]
       },
@@ -98664,7 +97952,7 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 69.1
+            "pct": 92.3
           },
           {
             "rank": 2,
@@ -98674,87 +97962,2133 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 12.2
+            "pct": 3.8
           },
           {
             "rank": 3,
-            "hp": 0,
-            "attack": 32,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 2,
-            "speed": 32,
-            "pct": 4.3
-          },
-          {
-            "rank": 4,
             "hp": 2,
             "attack": 0,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 32,
             "speed": 32,
-            "pct": 3.2
+            "pct": 3.8
+          }
+        ]
+      }
+    },
+    "heatran": {
+      "id": 485,
+      "name_ja": "ヒードラン",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 29,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 5,
+            "pct": 7.1
+          },
+          {
+            "rank": 2,
+            "hp": 31,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 0,
+            "spDefense": 6,
+            "speed": 23,
+            "pct": 7.1
+          },
+          {
+            "rank": 3,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 5.7
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.7
           },
           {
             "rank": 5,
+            "hp": 31,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 30,
+            "spDefense": 1,
+            "speed": 3,
+            "pct": 5.0
+          },
+          {
+            "rank": 6,
+            "hp": 25,
+            "attack": 0,
+            "defense": 4,
+            "spAttack": 20,
+            "spDefense": 0,
+            "speed": 17,
+            "pct": 4.3
+          },
+          {
+            "rank": 7,
+            "hp": 27,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 28,
+            "speed": 10,
+            "pct": 4.3
+          },
+          {
+            "rank": 8,
+            "hp": 25,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 9,
+            "pct": 3.6
+          },
+          {
+            "rank": 9,
+            "hp": 25,
+            "attack": 0,
+            "defense": 14,
+            "spAttack": 1,
+            "spDefense": 0,
+            "speed": 16,
+            "pct": 3.6
+          },
+          {
+            "rank": 10,
+            "hp": 31,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 3.6
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 29,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 5,
+            "pct": 7.1
+          },
+          {
+            "rank": 2,
+            "hp": 31,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 0,
+            "spDefense": 6,
+            "speed": 23,
+            "pct": 7.1
+          },
+          {
+            "rank": 3,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 5.7
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.7
+          },
+          {
+            "rank": 5,
+            "hp": 31,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 30,
+            "spDefense": 1,
+            "speed": 3,
+            "pct": 5.0
+          },
+          {
+            "rank": 6,
+            "hp": 25,
+            "attack": 0,
+            "defense": 4,
+            "spAttack": 20,
+            "spDefense": 0,
+            "speed": 17,
+            "pct": 4.3
+          },
+          {
+            "rank": 7,
+            "hp": 27,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 28,
+            "speed": 10,
+            "pct": 4.3
+          },
+          {
+            "rank": 8,
+            "hp": 25,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 9,
+            "pct": 3.6
+          },
+          {
+            "rank": 9,
+            "hp": 25,
+            "attack": 0,
+            "defense": 14,
+            "spAttack": 1,
+            "spDefense": 0,
+            "speed": 16,
+            "pct": 3.6
+          },
+          {
+            "rank": 10,
+            "hp": 31,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 3.6
+          }
+        ]
+      }
+    },
+    "latios": {
+      "id": 381,
+      "name_ja": "ラティオス",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 77.6
+          },
+          {
+            "rank": 2,
             "hp": 0,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 8.6
+          },
+          {
+            "rank": 3,
+            "hp": 6,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 28,
+            "pct": 5.2
+          },
+          {
+            "rank": 4,
+            "hp": 0,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 1.7
+          },
+          {
+            "rank": 5,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 6,
+            "speed": 26,
+            "pct": 1.7
+          },
+          {
+            "rank": 6,
+            "hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 0.9
+          },
+          {
+            "rank": 7,
+            "hp": 1,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 0.9
+          },
+          {
+            "rank": 8,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 4,
+            "spDefense": 0,
+            "speed": 30,
+            "pct": 0.9
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 0.9
+          },
+          {
+            "rank": 10,
+            "hp": 32,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 0,
+            "pct": 0.9
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 77.6
+          },
+          {
+            "rank": 2,
+            "hp": 0,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 8.6
+          },
+          {
+            "rank": 3,
+            "hp": 6,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 28,
+            "pct": 5.2
+          },
+          {
+            "rank": 4,
+            "hp": 0,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 1.7
+          },
+          {
+            "rank": 5,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 6,
+            "speed": 26,
+            "pct": 1.7
+          },
+          {
+            "rank": 6,
+            "hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 0.9
+          },
+          {
+            "rank": 7,
+            "hp": 1,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 0.9
+          },
+          {
+            "rank": 8,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 4,
+            "spDefense": 0,
+            "speed": 30,
+            "pct": 0.9
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 0.9
+          },
+          {
+            "rank": 10,
+            "hp": 32,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 0,
+            "pct": 0.9
+          }
+        ]
+      }
+    },
+    "dondozo": {
+      "id": 977,
+      "name_ja": "ヘイラッシャ",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 35.6
+          },
+          {
+            "rank": 2,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 16.4
+          },
+          {
+            "rank": 3,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 12.3
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 2,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 8.2
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 2,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.5
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 25,
+            "spAttack": 0,
+            "spDefense": 8,
+            "speed": 1,
+            "pct": 4.1
+          },
+          {
+            "rank": 7,
+            "hp": 8,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 26,
+            "speed": 0,
+            "pct": 2.7
+          },
+          {
+            "rank": 8,
+            "hp": 32,
+            "attack": 0,
+            "defense": 29,
+            "spAttack": 0,
+            "spDefense": 5,
+            "speed": 0,
+            "pct": 2.7
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 4,
+            "defense": 25,
+            "spAttack": 0,
+            "spDefense": 5,
+            "speed": 0,
+            "pct": 2.7
+          },
+          {
+            "rank": 10,
+            "hp": 0,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 1.4
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 35.6
+          },
+          {
+            "rank": 2,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 16.4
+          },
+          {
+            "rank": 3,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 12.3
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 2,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 8.2
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 2,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.5
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 25,
+            "spAttack": 0,
+            "spDefense": 8,
+            "speed": 1,
+            "pct": 4.1
+          },
+          {
+            "rank": 7,
+            "hp": 8,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 26,
+            "speed": 0,
+            "pct": 2.7
+          },
+          {
+            "rank": 8,
+            "hp": 32,
+            "attack": 0,
+            "defense": 29,
+            "spAttack": 0,
+            "spDefense": 5,
+            "speed": 0,
+            "pct": 2.7
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 4,
+            "defense": 25,
+            "spAttack": 0,
+            "spDefense": 5,
+            "speed": 0,
+            "pct": 2.7
+          },
+          {
+            "rank": 10,
+            "hp": 0,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 1.4
+          }
+        ]
+      }
+    },
+    "regieleki": {
+      "id": 894,
+      "name_ja": "レジエレキ",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 32.3
+          },
+          {
+            "rank": 2,
+            "hp": 26,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 8,
+            "speed": 0,
+            "pct": 10.8
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 29,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 5,
+            "pct": 7.7
+          },
+          {
+            "rank": 4,
+            "hp": 26,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 6,
+            "pct": 7.7
+          },
+          {
+            "rank": 5,
+            "hp": 2,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 2.2
+            "pct": 4.6
           },
           {
             "rank": 6,
-            "hp": 0,
-            "attack": 32,
-            "defense": 1,
-            "spAttack": 0,
-            "spDefense": 1,
-            "speed": 32,
-            "pct": 1.3
+            "hp": 14,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 20,
+            "pct": 4.6
           },
           {
             "rank": 7,
+            "hp": 30,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 4,
+            "pct": 4.6
+          },
+          {
+            "rank": 8,
+            "hp": 31,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 3,
+            "pct": 4.6
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 18,
+            "speed": 16,
+            "pct": 4.6
+          },
+          {
+            "rank": 10,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 4.6
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 32.3
+          },
+          {
+            "rank": 2,
+            "hp": 26,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 8,
+            "speed": 0,
+            "pct": 10.8
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 29,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 5,
+            "pct": 7.7
+          },
+          {
+            "rank": 4,
+            "hp": 26,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 6,
+            "pct": 7.7
+          },
+          {
+            "rank": 5,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 4.6
+          },
+          {
+            "rank": 6,
+            "hp": 14,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 20,
+            "pct": 4.6
+          },
+          {
+            "rank": 7,
+            "hp": 30,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 4,
+            "pct": 4.6
+          },
+          {
+            "rank": 8,
+            "hp": 31,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 3,
+            "pct": 4.6
+          },
+          {
+            "rank": 9,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 18,
+            "speed": 16,
+            "pct": 4.6
+          },
+          {
+            "rank": 10,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 2,
+            "pct": 4.6
+          }
+        ]
+      }
+    },
+    "greninja-battle-bond": {
+      "id": 0,
+      "name_ja": "",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 97.7
+          },
+          {
+            "rank": 2,
+            "hp": 12,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 21,
+            "pct": 2.3
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 97.7
+          },
+          {
+            "rank": 2,
+            "hp": 12,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 21,
+            "pct": 2.3
+          }
+        ]
+      }
+    },
+    "latias": {
+      "id": 380,
+      "name_ja": "ラティアス",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 24.3
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 16.2
+          },
+          {
+            "rank": 3,
+            "hp": 20,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 14,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 10.8
+          },
+          {
+            "rank": 4,
+            "hp": 8,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 25,
+            "pct": 8.1
+          },
+          {
+            "rank": 5,
+            "hp": 20,
+            "attack": 0,
+            "defense": 3,
+            "spAttack": 18,
+            "spDefense": 0,
+            "speed": 25,
+            "pct": 8.1
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 2,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 8.1
+          },
+          {
+            "rank": 7,
+            "hp": 4,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 29,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.7
+          },
+          {
+            "rank": 8,
+            "hp": 4,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 28,
+            "pct": 2.7
+          },
+          {
+            "rank": 9,
+            "hp": 18,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 10,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.7
+          },
+          {
+            "rank": 10,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 27,
+            "speed": 7,
+            "pct": 2.7
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 24.3
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 16.2
+          },
+          {
+            "rank": 3,
+            "hp": 20,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 14,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 10.8
+          },
+          {
+            "rank": 4,
+            "hp": 8,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 25,
+            "pct": 8.1
+          },
+          {
+            "rank": 5,
+            "hp": 20,
+            "attack": 0,
+            "defense": 3,
+            "spAttack": 18,
+            "spDefense": 0,
+            "speed": 25,
+            "pct": 8.1
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 2,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 8.1
+          },
+          {
+            "rank": 7,
+            "hp": 4,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 29,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.7
+          },
+          {
+            "rank": 8,
+            "hp": 4,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 28,
+            "pct": 2.7
+          },
+          {
+            "rank": 9,
+            "hp": 18,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 10,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.7
+          },
+          {
+            "rank": 10,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 27,
+            "speed": 7,
+            "pct": 2.7
+          }
+        ]
+      }
+    },
+    "tatsugiri-droopy": {
+      "id": 0,
+      "name_ja": "",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 51.2
+          },
+          {
+            "rank": 2,
+            "hp": 16,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 18,
+            "pct": 20.9
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 28,
+            "pct": 9.3
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 2,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 9.3
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 2,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 7.0
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 1,
+            "pct": 2.3
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 51.2
+          },
+          {
+            "rank": 2,
+            "hp": 16,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 18,
+            "pct": 20.9
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 6,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 28,
+            "pct": 9.3
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 2,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 9.3
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 2,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 7.0
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 1,
+            "pct": 2.3
+          }
+        ]
+      }
+    },
+    "regidrago": {
+      "id": 895,
+      "name_ja": "レジドラゴ",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 94.1
+          },
+          {
+            "rank": 2,
+            "hp": 0,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 2.9
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.9
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 94.1
+          },
+          {
+            "rank": 2,
+            "hp": 0,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 2.9
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 2.9
+          }
+        ]
+      }
+    },
+    "cobalion": {
+      "id": 638,
+      "name_ja": "コバルオン",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 80.0
+          },
+          {
+            "rank": 2,
+            "hp": 29,
+            "attack": 0,
+            "defense": 9,
+            "spAttack": 0,
+            "spDefense": 28,
+            "speed": 0,
+            "pct": 13.3
+          },
+          {
+            "rank": 3,
+            "hp": 29,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 5,
+            "speed": 0,
+            "pct": 6.7
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 80.0
+          },
+          {
+            "rank": 2,
+            "hp": 29,
+            "attack": 0,
+            "defense": 9,
+            "spAttack": 0,
+            "spDefense": 28,
+            "speed": 0,
+            "pct": 13.3
+          },
+          {
+            "rank": 3,
+            "hp": 29,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 5,
+            "speed": 0,
+            "pct": 6.7
+          }
+        ]
+      }
+    },
+    "regirock": {
+      "id": 377,
+      "name_ja": "レジロック",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 66.7
+          },
+          {
+            "rank": 2,
+            "hp": 8,
+            "attack": 25,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 33.3
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 66.7
+          },
+          {
+            "rank": 2,
+            "hp": 8,
+            "attack": 25,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 33.3
+          }
+        ]
+      }
+    },
+    "zangoose": {
+      "id": 335,
+      "name_ja": "ザングース",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 1,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 64.0
+          },
+          {
+            "rank": 2,
             "hp": 1,
             "attack": 32,
             "defense": 1,
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 0.6
+            "pct": 12.0
           },
           {
-            "rank": 8,
-            "hp": 32,
-            "attack": 0,
-            "defense": 2,
+            "rank": 3,
+            "hp": 27,
+            "attack": 32,
+            "defense": 3,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 32,
-            "pct": 0.4
+            "speed": 4,
+            "pct": 12.0
           },
           {
-            "rank": 9,
-            "hp": 32,
-            "attack": 2,
-            "defense": 0,
-            "spAttack": 0,
-            "spDefense": 0,
-            "speed": 32,
-            "pct": 0.4
-          },
-          {
-            "rank": 10,
-            "hp": 4,
+            "rank": 4,
+            "hp": 3,
             "attack": 32,
             "defense": 0,
             "spAttack": 0,
             "spDefense": 0,
-            "speed": 30,
-            "pct": 0.4
+            "speed": 31,
+            "pct": 4.0
+          },
+          {
+            "rank": 5,
+            "hp": 11,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 21,
+            "pct": 4.0
+          },
+          {
+            "rank": 6,
+            "hp": 31,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 3,
+            "pct": 4.0
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 1,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 64.0
+          },
+          {
+            "rank": 2,
+            "hp": 1,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 12.0
+          },
+          {
+            "rank": 3,
+            "hp": 27,
+            "attack": 32,
+            "defense": 3,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 4,
+            "pct": 12.0
+          },
+          {
+            "rank": 4,
+            "hp": 3,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 31,
+            "pct": 4.0
+          },
+          {
+            "rank": 5,
+            "hp": 11,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 21,
+            "pct": 4.0
+          },
+          {
+            "rank": 6,
+            "hp": 31,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 3,
+            "pct": 4.0
+          }
+        ]
+      }
+    },
+    "porygon-z": {
+      "id": 474,
+      "name_ja": "ポリゴンＺ",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 31,
+            "attack": 0,
+            "defense": 19,
+            "spAttack": 7,
+            "spDefense": 1,
+            "speed": 8,
+            "pct": 47.1
+          },
+          {
+            "rank": 2,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 29.4
+          },
+          {
+            "rank": 3,
+            "hp": 1,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 23.5
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 31,
+            "attack": 0,
+            "defense": 19,
+            "spAttack": 7,
+            "spDefense": 1,
+            "speed": 8,
+            "pct": 47.1
+          },
+          {
+            "rank": 2,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 29.4
+          },
+          {
+            "rank": 3,
+            "hp": 1,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 23.5
+          }
+        ]
+      }
+    },
+    "grafaiai": {
+      "id": 945,
+      "name_ja": "タギングル",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 31,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 1,
+            "pct": 100.0
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 31,
+            "attack": 0,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 1,
+            "pct": 100.0
+          }
+        ]
+      }
+    },
+    "tatsugiri": {
+      "id": 0,
+      "name_ja": "",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 73.7
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 31,
+            "spDefense": 0,
+            "speed": 1,
+            "pct": 10.5
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 5.3
+          },
+          {
+            "rank": 4,
+            "hp": 26,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 30,
+            "spDefense": 0,
+            "speed": 10,
+            "pct": 5.3
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.3
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 73.7
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 31,
+            "spDefense": 0,
+            "speed": 1,
+            "pct": 10.5
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 5.3
+          },
+          {
+            "rank": 4,
+            "hp": 26,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 30,
+            "spDefense": 0,
+            "speed": 10,
+            "pct": 5.3
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 5.3
+          }
+        ]
+      }
+    },
+    "terrakion": {
+      "id": 639,
+      "name_ja": "テラキオン",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 57.1
+          },
+          {
+            "rank": 2,
+            "hp": 3,
+            "attack": 31,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 23.8
+          },
+          {
+            "rank": 3,
+            "hp": 1,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 9.5
+          },
+          {
+            "rank": 4,
+            "hp": 0,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 4.8
+          },
+          {
+            "rank": 5,
+            "hp": 1,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 4.8
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 57.1
+          },
+          {
+            "rank": 2,
+            "hp": 3,
+            "attack": 31,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 23.8
+          },
+          {
+            "rank": 3,
+            "hp": 1,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 9.5
+          },
+          {
+            "rank": 4,
+            "hp": 0,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 32,
+            "pct": 4.8
+          },
+          {
+            "rank": 5,
+            "hp": 1,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 4.8
+          }
+        ]
+      }
+    },
+    "regice": {
+      "id": 378,
+      "name_ja": "レジアイス",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 0,
+            "pct": 38.9
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 16.7
+          },
+          {
+            "rank": 3,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 16.7
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 11.1
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 10,
+            "spAttack": 24,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 11.1
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 2,
+            "pct": 5.6
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 0,
+            "defense": 1,
+            "spAttack": 32,
+            "spDefense": 1,
+            "speed": 0,
+            "pct": 38.9
+          },
+          {
+            "rank": 2,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 32,
+            "spDefense": 2,
+            "speed": 0,
+            "pct": 16.7
+          },
+          {
+            "rank": 3,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 32,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 16.7
+          },
+          {
+            "rank": 4,
+            "hp": 32,
+            "attack": 0,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 0,
+            "pct": 11.1
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 0,
+            "defense": 10,
+            "spAttack": 24,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 11.1
+          },
+          {
+            "rank": 6,
+            "hp": 32,
+            "attack": 0,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 32,
+            "speed": 2,
+            "pct": 5.6
+          }
+        ]
+      }
+    },
+    "regigigas": {
+      "id": 486,
+      "name_ja": "レジギガス",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 0,
+            "pct": 87.5
+          },
+          {
+            "rank": 2,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 12.5
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 32,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 1,
+            "speed": 0,
+            "pct": 87.5
+          },
+          {
+            "rank": 2,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 12.5
+          }
+        ]
+      }
+    },
+    "flamigo": {
+      "id": 973,
+      "name_ja": "カラミンゴ",
+      "single": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 100.0
+          }
+        ]
+      },
+      "double": {
+        "ev_distributions": [
+          {
+            "rank": 1,
+            "hp": 2,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 100.0
           }
         ]
       }
