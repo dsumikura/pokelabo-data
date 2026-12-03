@@ -21,19 +21,19 @@
       "name" : "weather_terrain.json"
     },
     {
-      "caseCount" : 124,
+      "caseCount" : 148,
       "name" : "abilities_attacker.json"
     },
     {
-      "caseCount" : 64,
+      "caseCount" : 75,
       "name" : "abilities_defender.json"
     },
     {
-      "caseCount" : 60,
+      "caseCount" : 64,
       "name" : "items.json"
     },
     {
-      "caseCount" : 58,
+      "caseCount" : 93,
       "name" : "special_moves.json"
     },
     {
@@ -46,8 +46,8 @@
     }
   ],
   "generator" : {
-    "generatedAt" : "2026-12-03T15:28:13Z",
-    "sourceCommit" : "5158c15"
+    "generatedAt" : "2026-12-03T22:18:27Z",
+    "sourceCommit" : "a44707c"
   },
   "schemaVersion" : 1
 }

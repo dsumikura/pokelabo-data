@@ -75,6 +75,7 @@ golden/damage/
 | combatant `.evs` / `.ranks` | 全 0 | 非 0 のみのスパース辞書 `{"attack": 32}`。EV は 0..32（**直接加算**、本家の /4 ではない）。IV は全実装 31 固定 |
 | combatant `.status` | null | "burn" / "paralysis" / "poison" / "badPoison" / "sleep" / "freeze" |
 | combatant `.weight` | 50.0 | kg（重さ依存技用） |
+| combatant `.speciesId` | 0 | ポケモンの図鑑 id（pokemon.json の `id`）。種族で効果が決まるもの（でんきだま = 25、レイジングブル = パルデアのケンタロス 10250〜10252）のケースだけ出力する。0 は「指定なし」。schemaVersion 1 の後方互換な追加（2026-12-04、Swift v2.1.19 ビルド 2） |
 | move `.id` | 0 | 特殊挙動判定に id を使う技（473 サイコショック等）のみ実 id |
 | move `.power` | 出力（null = 威力なし） | 固定ダメージ技等 |
 | move `.flags` | 全 false | true のみのスパース辞書。キーは MoveFlags と同名 |

@@ -362,6 +362,79 @@
     ]
   },
   {
+    "description" : "カブトアーマー: 確定急所技でも急所にならない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_battle_armor_always_critical",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Battle Armor",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "flags" : {
+          "alwaysCritical" : true
+        },
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Battle Armor",
+      "critical"
+    ]
+  },
+  {
     "description" : "わざわいのたま: 攻撃側が持つと相手のとくぼう0.75倍（特殊）",
     "expected" : {
       "allDamages" : [
@@ -1132,6 +1205,150 @@
     ]
   },
   {
+    "description" : "もらいび: 天候なしのウェザーボール（ノーマル）は当たる",
+    "expected" : {
+      "allDamages" : [
+        33,
+        34,
+        34,
+        34,
+        36,
+        36,
+        36,
+        36,
+        37,
+        37,
+        37,
+        37,
+        39,
+        39,
+        39,
+        40
+      ],
+      "isImmune" : false,
+      "maxDamage" : 40,
+      "minDamage" : 33,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_flash_fire_weather_ball_none",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Flash Fire",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Flash Fire",
+      "weather_ball"
+    ]
+  },
+  {
+    "description" : "もらいび: 晴れでほのお化したウェザーボールは無効",
+    "expected" : {
+      "allDamages" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "isImmune" : true,
+      "maxDamage" : 0,
+      "minDamage" : 0,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_flash_fire_weather_ball_sun",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "weather" : "sun"
+      },
+      "defender" : {
+        "ability" : "Flash Fire",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Flash Fire",
+      "weather_ball",
+      "weather",
+      "immunity"
+    ]
+  },
+  {
     "description" : "もふもふ: 接触技のダメージ半減",
     "expected" : {
       "allDamages" : [
@@ -1706,26 +1923,26 @@
     "description" : "ファーコート: 特殊には効かない",
     "expected" : {
       "allDamages" : [
-        22,
-        23,
-        23,
-        23,
-        24,
-        24,
-        24,
-        24,
-        25,
-        25,
-        25,
-        25,
-        26,
-        26,
-        26,
-        27
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
       ],
       "isImmune" : false,
-      "maxDamage" : 27,
-      "minDamage" : 22,
+      "maxDamage" : 53,
+      "minDamage" : 45,
       "typeEffectiveness" : 1
     },
     "id" : "ability_def_fur_coat_off",
@@ -1841,6 +2058,217 @@
     ]
   },
   {
+    "description" : "ファーコート: ぼうぎょで計算するサイコショックには効く",
+    "expected" : {
+      "allDamages" : [
+        18,
+        18,
+        19,
+        19,
+        19,
+        19,
+        20,
+        20,
+        20,
+        20,
+        20,
+        21,
+        21,
+        21,
+        21,
+        22
+      ],
+      "isImmune" : false,
+      "maxDamage" : 22,
+      "minDamage" : 18,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_fur_coat_psyshock",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Fur Coat",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 473,
+        "power" : 80,
+        "type" : "psychic"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Fur Coat",
+      "psyshock"
+    ]
+  },
+  {
+    "description" : "くさのけがわ: グラスフィールドで物理技にはぼうぎょ1.5倍",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        48,
+        48,
+        48,
+        49,
+        49,
+        49,
+        51,
+        51,
+        51,
+        52,
+        52,
+        54
+      ],
+      "isImmune" : false,
+      "maxDamage" : 54,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_grass_pelt_grassy",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "grassy"
+      },
+      "defender" : {
+        "ability" : "Grass Pelt",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Grass Pelt",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "くさのけがわ: グラスフィールドでも特殊技には効かない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_grass_pelt_grassy_special",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "grassy"
+      },
+      "defender" : {
+        "ability" : "Grass Pelt",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Grass Pelt",
+      "terrain"
+    ]
+  },
+  {
     "description" : "くさのけがわ: 特殊には効かない",
     "expected" : {
       "allDamages" : [
@@ -1910,29 +2338,29 @@
     ]
   },
   {
-    "description" : "くさのけがわ: 物理でぼうぎょ1.5倍（実装では常時適用）",
+    "description" : "くさのけがわ: グラスフィールドでなければ物理技でも補正なし",
     "expected" : {
       "allDamages" : [
-        45,
-        45,
-        46,
-        46,
-        48,
-        48,
-        48,
-        49,
-        49,
-        49,
-        51,
-        51,
-        51,
-        52,
-        52,
-        54
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
       ],
       "isImmune" : false,
-      "maxDamage" : 54,
-      "minDamage" : 45,
+      "maxDamage" : 79,
+      "minDamage" : 67,
       "typeEffectiveness" : 1
     },
     "id" : "ability_def_grass_pelt_on",
@@ -2603,6 +3031,148 @@
     ]
   },
   {
+    "description" : "ふしぎなうろこ: ぼうぎょで計算するサイコショックには効く",
+    "expected" : {
+      "allDamages" : [
+        24,
+        24,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        29
+      ],
+      "isImmune" : false,
+      "maxDamage" : 29,
+      "minDamage" : 24,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_marvel_scale_psyshock",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Marvel Scale",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "burn",
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 473,
+        "power" : 80,
+        "type" : "psychic"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Marvel Scale",
+      "psyshock"
+    ]
+  },
+  {
+    "description" : "ふしぎなうろこ: とくぼうで計算する特殊技には効かない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_marvel_scale_special_off",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Marvel Scale",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "burn",
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Marvel Scale"
+    ]
+  },
+  {
     "description" : "でんきエンジン: でんき技無効",
     "expected" : {
       "allDamages" : [
@@ -3230,6 +3800,149 @@
       "ability",
       "ability:Shadow Shield",
       "multiscale"
+    ]
+  },
+  {
+    "description" : "シェルアーマー: 急所の指定があっても急所にならない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_shell_armor_critical",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isCritical" : true
+      },
+      "defender" : {
+        "ability" : "Shell Armor",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Shell Armor",
+      "critical"
+    ]
+  },
+  {
+    "description" : "シェルアーマー: かたやぶりでは無視されて急所になる",
+    "expected" : {
+      "allDamages" : [
+        100,
+        100,
+        102,
+        103,
+        105,
+        106,
+        106,
+        108,
+        109,
+        111,
+        112,
+        112,
+        114,
+        115,
+        117,
+        118
+      ],
+      "isImmune" : false,
+      "maxDamage" : 118,
+      "minDamage" : 100,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_shell_armor_mold_breaker",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isCritical" : true
+      },
+      "defender" : {
+        "ability" : "Shell Armor",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Shell Armor",
+      "critical",
+      "mold_breaker",
+      "ability:Mold Breaker"
     ]
   },
   {
@@ -3999,6 +4712,76 @@
     "tags" : [
       "ability",
       "ability:Thick Fat"
+    ]
+  },
+  {
+    "description" : "あついしぼう: スキンの無いノーマル技は軽減されない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_def_thick_fat_unskinned_normal",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Thick Fat",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Thick Fat",
+      "skin"
     ]
   },
   {

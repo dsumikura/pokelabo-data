@@ -554,6 +554,150 @@
     ]
   },
   {
+    "description" : "もうか: 天候なしのウェザーボール（ノーマル）には乗らない",
+    "expected" : {
+      "allDamages" : [
+        33,
+        34,
+        34,
+        34,
+        36,
+        36,
+        36,
+        36,
+        37,
+        37,
+        37,
+        37,
+        39,
+        39,
+        39,
+        40
+      ],
+      "isImmune" : false,
+      "maxDamage" : 40,
+      "minDamage" : 33,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_blaze_weather_ball_none",
+    "input" : {
+      "attacker" : {
+        "ability" : "Blaze",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isHPLow" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Blaze",
+      "weather_ball"
+    ]
+  },
+  {
+    "description" : "もうか: 晴れでほのお化したウェザーボールにも乗る",
+    "expected" : {
+      "allDamages" : [
+        100,
+        101,
+        102,
+        103,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        112,
+        113,
+        114,
+        115,
+        116,
+        118
+      ],
+      "isImmune" : false,
+      "maxDamage" : 118,
+      "minDamage" : 100,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_blaze_weather_ball_sun",
+    "input" : {
+      "attacker" : {
+        "ability" : "Blaze",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isHPLow" : true,
+        "weather" : "sun"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Blaze",
+      "weather_ball",
+      "weather"
+    ]
+  },
+  {
     "description" : "ダークオーラ: 他タイプには乗らない",
     "expected" : {
       "allDamages" : [
@@ -1253,6 +1397,146 @@
     ]
   },
   {
+    "description" : "フェアリーオーラ: フェアリー以外の技には乗らない",
+    "expected" : {
+      "allDamages" : [
+        63,
+        64,
+        64,
+        66,
+        66,
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75
+      ],
+      "isImmune" : false,
+      "maxDamage" : 75,
+      "minDamage" : 63,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_fairy_aura_other_type_95",
+    "input" : {
+      "attacker" : {
+        "ability" : "Fairy Aura",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 95,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Fairy Aura",
+      "aura"
+    ]
+  },
+  {
+    "description" : "フェアリーオーラ: 補正は5448/4096（威力95→126）",
+    "expected" : {
+      "allDamages" : [
+        56,
+        56,
+        57,
+        58,
+        58,
+        59,
+        60,
+        60,
+        61,
+        62,
+        62,
+        63,
+        64,
+        64,
+        65,
+        66
+      ],
+      "isImmune" : false,
+      "maxDamage" : 66,
+      "minDamage" : 56,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_fairy_aura_power_95",
+    "input" : {
+      "attacker" : {
+        "ability" : "Fairy Aura",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 95,
+        "type" : "fairy"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Fairy Aura",
+      "aura"
+    ]
+  },
+  {
     "description" : "ほのおのたてがみ: 他タイプには乗らない",
     "expected" : {
       "allDamages" : [
@@ -1808,6 +2092,76 @@
     ]
   },
   {
+    "description" : "フラワーギフト: こうげきだけを上げるので、晴れでも特殊技には乗らない",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_flower_gift_special_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Flower Gift",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "weather" : "sun"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "grass"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Flower Gift",
+      "weather"
+    ]
+  },
+  {
     "description" : "エレキスキン: ノーマル技→でんき化+ブースト（みず相手に抜群化で検証）",
     "expected" : {
       "allDamages" : [
@@ -2016,29 +2370,29 @@
     ]
   },
   {
-    "description" : "こんじょう×やけど: やけど半減との相互作用（参照実装の挙動を固定）",
+    "description" : "こんじょう×やけど: こうげき1.5倍、やけどの物理半減は受けない",
     "expected" : {
       "allDamages" : [
-        50,
-        50,
-        51,
-        51,
-        52,
-        53,
-        53,
-        54,
-        54,
-        55,
-        56,
-        56,
-        57,
-        57,
-        58,
-        59
+        100,
+        100,
+        102,
+        103,
+        105,
+        106,
+        106,
+        108,
+        109,
+        111,
+        112,
+        112,
+        114,
+        115,
+        117,
+        118
       ],
       "isImmune" : false,
-      "maxDamage" : 59,
-      "minDamage" : 50,
+      "maxDamage" : 118,
+      "minDamage" : 100,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_guts_burn",
@@ -2216,6 +2570,76 @@
       },
       "move" : {
         "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Guts"
+    ]
+  },
+  {
+    "description" : "こんじょう: こうげきだけを上げるので、状態異常でも特殊技には乗らない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_guts_special_status",
+    "input" : {
+      "attacker" : {
+        "ability" : "Guts",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "paralysis",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
         "power" : 100,
         "type" : "normal"
       }
@@ -3074,6 +3498,153 @@
     ]
   },
   {
+    "description" : "うるおいボイス: 音技はみずタイプになる（倍率なし）",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_liquid_voice_plain",
+    "input" : {
+      "attacker" : {
+        "ability" : "Liquid Voice",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "flags" : {
+          "isSound" : true
+        },
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Liquid Voice"
+    ]
+  },
+  {
+    "description" : "うるおいボイス: みず化した音技は相手のちょすいで無効",
+    "expected" : {
+      "allDamages" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "isImmune" : true,
+      "maxDamage" : 0,
+      "minDamage" : 0,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_liquid_voice_water_absorb",
+    "input" : {
+      "attacker" : {
+        "ability" : "Liquid Voice",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Water Absorb",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "flags" : {
+          "isSound" : true
+        },
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Liquid Voice",
+      "immunity",
+      "ability:Water Absorb"
+    ]
+  },
+  {
     "description" : "メガランチャー: 非はどう技には乗らない",
     "expected" : {
       "allDamages" : [
@@ -3424,6 +3995,150 @@
     ]
   },
   {
+    "description" : "かたやぶり: ファーコートを無視する",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_mold_breaker_fur_coat",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Fur Coat",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Mold Breaker",
+      "mold_breaker",
+      "ability:Fur Coat"
+    ]
+  },
+  {
+    "description" : "かたやぶり: マルチスケイルを無視する",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_mold_breaker_multiscale",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Multiscale",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Mold Breaker",
+      "mold_breaker",
+      "ability:Multiscale"
+    ]
+  },
+  {
     "description" : "かたやぶり比較用: 特性なしではふゆうで無効",
     "expected" : {
       "allDamages" : [
@@ -3565,6 +4280,299 @@
       "ability:Mold Breaker",
       "mold_breaker",
       "ability:Levitate"
+    ]
+  },
+  {
+    "description" : "かたやぶり: プリズムアーマーは無視できず、効果抜群の軽減が残る",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 2
+    },
+    "id" : "ability_atk_mold_breaker_prism_armor",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Prism Armor",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Mold Breaker",
+      "mold_breaker",
+      "ability:Prism Armor"
+    ]
+  },
+  {
+    "description" : "かたやぶり: ファントムガードは無視できず、HP満タンのダメージ半減が残る",
+    "expected" : {
+      "allDamages" : [
+        33,
+        33,
+        34,
+        34,
+        35,
+        35,
+        36,
+        36,
+        36,
+        36,
+        37,
+        37,
+        38,
+        38,
+        39,
+        39
+      ],
+      "isImmune" : false,
+      "maxDamage" : 39,
+      "minDamage" : 33,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_mold_breaker_shadow_shield",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Shadow Shield",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Mold Breaker",
+      "mold_breaker",
+      "ability:Shadow Shield"
+    ]
+  },
+  {
+    "description" : "かたやぶり: ハードロックを無視する",
+    "expected" : {
+      "allDamages" : [
+        90,
+        90,
+        92,
+        92,
+        94,
+        94,
+        96,
+        96,
+        98,
+        98,
+        100,
+        100,
+        102,
+        102,
+        104,
+        106
+      ],
+      "isImmune" : false,
+      "maxDamage" : 106,
+      "minDamage" : 90,
+      "typeEffectiveness" : 2
+    },
+    "id" : "ability_atk_mold_breaker_solid_rock",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Solid Rock",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Mold Breaker",
+      "mold_breaker",
+      "ability:Solid Rock"
+    ]
+  },
+  {
+    "description" : "かたやぶり: 相手のてんねんを無視して、自分のこうげきランクが効く",
+    "expected" : {
+      "allDamages" : [
+        132,
+        133,
+        135,
+        136,
+        138,
+        139,
+        141,
+        142,
+        144,
+        145,
+        147,
+        148,
+        150,
+        151,
+        153,
+        156
+      ],
+      "isImmune" : false,
+      "maxDamage" : 156,
+      "minDamage" : 132,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_mold_breaker_unaware",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "ranks" : {
+          "attack" : 2
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Unaware",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Mold Breaker",
+      "mold_breaker",
+      "unaware",
+      "rank",
+      "ability:Unaware"
     ]
   },
   {
@@ -3839,6 +4847,76 @@
         "category" : "physical",
         "power" : 100,
         "type" : "fire"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Orichalcum Pulse",
+      "weather"
+    ]
+  },
+  {
+    "description" : "ひひいろのこどう: こうげきだけを上げるので、晴れでも特殊技には乗らない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_orichalcum_pulse_special_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Orichalcum Pulse",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "weather" : "sun"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "normal"
       }
     },
     "tags" : [
@@ -4367,6 +5445,76 @@
     ]
   },
   {
+    "description" : "フェアリースキン: 通常のノーマル技はフェアリー化して1.2倍",
+    "expected" : {
+      "allDamages" : [
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32
+      ],
+      "isImmune" : false,
+      "maxDamage" : 32,
+      "minDamage" : 27,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_pixilate_normal_move_50",
+    "input" : {
+      "attacker" : {
+        "ability" : "Pixilate",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Pixilate",
+      "skin"
+    ]
+  },
+  {
     "description" : "フェアリースキン: ノーマル以外の技は変換されない",
     "expected" : {
       "allDamages" : [
@@ -4504,6 +5652,78 @@
       "ability",
       "ability:Pixilate",
       "skin"
+    ]
+  },
+  {
+    "description" : "フェアリースキン: ウェザーボールはスキンの対象外（天候なしでもノーマルのまま）",
+    "expected" : {
+      "allDamages" : [
+        33,
+        34,
+        34,
+        34,
+        36,
+        36,
+        36,
+        36,
+        37,
+        37,
+        37,
+        37,
+        39,
+        39,
+        39,
+        40
+      ],
+      "isImmune" : false,
+      "maxDamage" : 40,
+      "minDamage" : 33,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_pixilate_weather_ball_none",
+    "input" : {
+      "attacker" : {
+        "ability" : "Pixilate",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Pixilate",
+      "skin",
+      "weather_ball"
     ]
   },
   {
@@ -5355,6 +6575,78 @@
       "ability",
       "ability:Refrigerate",
       "skin"
+    ]
+  },
+  {
+    "description" : "フリーズスキン: こおり化したノーマル技は相手のあついしぼうで半減",
+    "expected" : {
+      "allDamages" : [
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32
+      ],
+      "isImmune" : false,
+      "maxDamage" : 32,
+      "minDamage" : 27,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_refrigerate_thick_fat",
+    "input" : {
+      "attacker" : {
+        "ability" : "Refrigerate",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Thick Fat",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Refrigerate",
+      "skin",
+      "ability:Thick Fat"
     ]
   },
   {
@@ -6617,6 +7909,76 @@
     ]
   },
   {
+    "description" : "サンパワー: とくこうだけを上げるので、晴れでも物理技には乗らない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        68,
+        69,
+        70,
+        71,
+        71,
+        72,
+        73,
+        74,
+        75,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_solar_power_physical_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Solar Power",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "weather" : "sun"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "fire"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Solar Power",
+      "weather"
+    ]
+  },
+  {
     "description" : "はりこみ比較用: 特性なしの同条件",
     "expected" : {
       "allDamages" : [
@@ -7176,6 +8538,75 @@
     ]
   },
   {
+    "description" : "そうだいしょう: 倒れた味方5体で6144/4096（威力65→97）",
+    "expected" : {
+      "allDamages" : [
+        43,
+        43,
+        44,
+        44,
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        51
+      ],
+      "isImmune" : false,
+      "maxDamage" : 51,
+      "minDamage" : 43,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_supreme_overlord_five",
+    "input" : {
+      "attacker" : {
+        "ability" : "Supreme Overlord",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "supremeOverlordCount" : 5
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 65,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Supreme Overlord"
+    ]
+  },
+  {
     "description" : "そうだいしょう: 倒れた味方0では補正なし",
     "expected" : {
       "allDamages" : [
@@ -7305,6 +8736,75 @@
       "move" : {
         "category" : "physical",
         "power" : 100,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Supreme Overlord"
+    ]
+  },
+  {
+    "description" : "そうだいしょう: 倒れた味方0では補正なし（威力65）",
+    "expected" : {
+      "allDamages" : [
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32,
+        32,
+        32,
+        33,
+        33,
+        33,
+        34,
+        34,
+        35
+      ],
+      "isImmune" : false,
+      "maxDamage" : 35,
+      "minDamage" : 29,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_supreme_overlord_zero_65",
+    "input" : {
+      "attacker" : {
+        "ability" : "Supreme Overlord",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 65,
         "type" : "dark"
       }
     },
@@ -7590,29 +9090,172 @@
     ]
   },
   {
+    "description" : "テクニシャン: 天候なしのウェザーボール（威力50）には乗る",
+    "expected" : {
+      "allDamages" : [
+        51,
+        51,
+        51,
+        52,
+        52,
+        54,
+        54,
+        54,
+        55,
+        55,
+        57,
+        57,
+        57,
+        58,
+        58,
+        60
+      ],
+      "isImmune" : false,
+      "maxDamage" : 60,
+      "minDamage" : 51,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_technician_weather_ball_none",
+    "input" : {
+      "attacker" : {
+        "ability" : "Technician",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Technician",
+      "weather_ball"
+    ]
+  },
+  {
+    "description" : "テクニシャン: 晴れのウェザーボール（威力100）には乗らない",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        68,
+        69,
+        70,
+        71,
+        71,
+        72,
+        73,
+        74,
+        75,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_technician_weather_ball_sun",
+    "input" : {
+      "attacker" : {
+        "ability" : "Technician",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "weather" : "sun"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 311,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Technician",
+      "weather_ball",
+      "weather"
+    ]
+  },
+  {
     "description" : "テラボルテージ: かたやぶり同等（あついしぼう無視）",
     "expected" : {
       "allDamages" : [
-        22,
-        23,
-        23,
-        23,
-        24,
-        24,
-        24,
-        24,
-        25,
-        25,
-        25,
-        25,
-        26,
-        26,
-        26,
-        27
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
       ],
       "isImmune" : false,
-      "maxDamage" : 27,
-      "minDamage" : 22,
+      "maxDamage" : 53,
+      "minDamage" : 45,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_teravolt_on",
@@ -8572,26 +10215,26 @@
     "description" : "ターボブレイズ: かたやぶり同等（フィルター無視）",
     "expected" : {
       "allDamages" : [
-        67,
-        67,
-        69,
-        69,
-        70,
-        70,
-        72,
-        72,
-        73,
-        73,
-        75,
-        75,
-        76,
-        76,
-        78,
-        79
+        90,
+        90,
+        92,
+        92,
+        94,
+        94,
+        96,
+        96,
+        98,
+        98,
+        100,
+        100,
+        102,
+        102,
+        104,
+        106
       ],
       "isImmune" : false,
-      "maxDamage" : 79,
-      "minDamage" : 67,
+      "maxDamage" : 106,
+      "minDamage" : 90,
       "typeEffectiveness" : 2
     },
     "id" : "ability_atk_turboblaze_on",
@@ -8783,6 +10426,81 @@
     "tags" : [
       "ability",
       "ability:None",
+      "unaware",
+      "rank"
+    ]
+  },
+  {
+    "description" : "てんねん: かたやぶりでなければ、相手のこうげきランクを無視する",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_unaware_without_mold_breaker",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "ranks" : {
+          "attack" : 2
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Unaware",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Unaware",
+      "ability:Mold Breaker",
       "unaware",
       "rank"
     ]

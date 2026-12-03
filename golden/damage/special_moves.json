@@ -284,6 +284,292 @@
     ]
   },
   {
+    "description" : "かわらわり(280): リフレクターを壊してから当たる",
+    "expected" : {
+      "allDamages" : [
+        34,
+        34,
+        34,
+        35,
+        35,
+        36,
+        36,
+        36,
+        37,
+        37,
+        38,
+        38,
+        38,
+        39,
+        39,
+        40
+      ],
+      "isImmune" : false,
+      "maxDamage" : 40,
+      "minDamage" : 34,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_brick_break_reflect",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderSide" : {
+          "isReflect" : true
+        }
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 280,
+        "power" : 75,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "walls"
+    ]
+  },
+  {
+    "description" : "かわらわり(280): 小さいダメージでもリフレクターで減らない",
+    "expected" : {
+      "allDamages" : [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "isImmune" : false,
+      "maxDamage" : 2,
+      "minDamage" : 1,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_brick_break_reflect_small",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 5,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderSide" : {
+          "isReflect" : true
+        }
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 200,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "evs" : {
+          "defense" : 32
+        },
+        "ranks" : {
+          "defense" : 6
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 280,
+        "power" : 75,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "walls"
+    ]
+  },
+  {
+    "description" : "しおみず(362): 相手のHPが半分より多ければ威力65のまま",
+    "expected" : {
+      "allDamages" : [
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32,
+        32,
+        32,
+        33,
+        33,
+        33,
+        34,
+        34,
+        35
+      ],
+      "isImmune" : false,
+      "maxDamage" : 35,
+      "minDamage" : 29,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_brine_full_hp",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 105,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 362,
+        "power" : 65,
+        "type" : "water"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "hp_dependent"
+    ]
+  },
+  {
+    "description" : "しおみず(362): 相手の残りHPが半分以下なら威力2倍（HP実数値180で割り切れる構成）",
+    "expected" : {
+      "allDamages" : [
+        57,
+        58,
+        59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63,
+        63,
+        64,
+        65,
+        65,
+        66,
+        67,
+        68
+      ],
+      "isImmune" : false,
+      "maxDamage" : 68,
+      "minDamage" : 57,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_brine_half_hp",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderHPRatio" : 0.5
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 105,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 362,
+        "power" : 65,
+        "type" : "water"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "hp_dependent"
+    ]
+  },
+  {
     "description" : "にぎりつぶす(462): 相手HP満タンで最大威力",
     "expected" : {
       "allDamages" : [
@@ -425,6 +711,149 @@
     "tags" : [
       "special_move",
       "hp_dependent"
+    ]
+  },
+  {
+    "description" : "ＤＤラリアット(663): 相手のぼうぎょ上昇を無視する",
+    "expected" : {
+      "allDamages" : [
+        38,
+        38,
+        39,
+        39,
+        40,
+        40,
+        40,
+        41,
+        41,
+        42,
+        42,
+        43,
+        43,
+        44,
+        44,
+        45
+      ],
+      "isImmune" : false,
+      "maxDamage" : 45,
+      "minDamage" : 38,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_darkest_lariat_ignores_defense_rank",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "ranks" : {
+          "defense" : 2
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 663,
+        "power" : 85,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "rank"
+    ]
+  },
+  {
+    "description" : "ＤＤラリアット比較用: ほかの技は相手のぼうぎょ上昇が効く",
+    "expected" : {
+      "allDamages" : [
+        19,
+        19,
+        20,
+        20,
+        20,
+        20,
+        20,
+        21,
+        21,
+        21,
+        21,
+        22,
+        22,
+        22,
+        22,
+        23
+      ],
+      "isImmune" : false,
+      "maxDamage" : 23,
+      "minDamage" : 19,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_defense_rank_plus2_without_ignore",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "ranks" : {
+          "defense" : 2
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 85,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "rank"
     ]
   },
   {
@@ -704,6 +1133,79 @@
     ]
   },
   {
+    "description" : "エレキボール(486): こだわりスカーフで上がった素早さで威力を決める",
+    "expected" : {
+      "allDamages" : [
+        36,
+        36,
+        37,
+        37,
+        38,
+        38,
+        39,
+        39,
+        39,
+        40,
+        40,
+        41,
+        41,
+        42,
+        42,
+        43
+      ],
+      "isImmune" : false,
+      "maxDamage" : 43,
+      "minDamage" : 36,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_electro_ball_choice_scarf",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Choice Scarf",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 50
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 486,
+        "powerType" : {
+          "variable" : "electroball"
+        },
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "item:Choice Scarf"
+    ]
+  },
+  {
     "description" : "エレキボール(486): 自分が速いほど高威力",
     "expected" : {
       "allDamages" : [
@@ -772,6 +1274,303 @@
     "tags" : [
       "special_move",
       "speed_dependent"
+    ]
+  },
+  {
+    "description" : "エレキボール(486): こだわりスカーフなしの比較用",
+    "expected" : {
+      "allDamages" : [
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32
+      ],
+      "isImmune" : false,
+      "maxDamage" : 32,
+      "minDamage" : 27,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_electro_ball_no_scarf",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 50
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 486,
+        "powerType" : {
+          "variable" : "electroball"
+        },
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "item:Choice Scarf"
+    ]
+  },
+  {
+    "description" : "エレキボール(486): まひで半分になった素早さで威力を決める",
+    "expected" : {
+      "allDamages" : [
+        18,
+        18,
+        19,
+        19,
+        19,
+        19,
+        20,
+        20,
+        20,
+        20,
+        20,
+        21,
+        21,
+        21,
+        21,
+        22
+      ],
+      "isImmune" : false,
+      "maxDamage" : 22,
+      "minDamage" : 18,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_electro_ball_paralysis",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "paralysis",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 486,
+        "powerType" : {
+          "variable" : "electroball"
+        },
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "ability:Quick Feet"
+    ]
+  },
+  {
+    "description" : "エレキボール(486): はやあしは まひ でも素早さが半分にならない",
+    "expected" : {
+      "allDamages" : [
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32
+      ],
+      "isImmune" : false,
+      "maxDamage" : 32,
+      "minDamage" : 27,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_electro_ball_quick_feet_paralysis",
+    "input" : {
+      "attacker" : {
+        "ability" : "Quick Feet",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "paralysis",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 486,
+        "powerType" : {
+          "variable" : "electroball"
+        },
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "ability:Quick Feet"
+    ]
+  },
+  {
+    "description" : "エレキボール(486): 相手の素早さが0なら威力40",
+    "expected" : {
+      "allDamages" : [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "isImmune" : false,
+      "maxDamage" : 3,
+      "minDamage" : 2,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_electro_ball_zero_speed_target",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 5
+        },
+        "item" : "Iron Ball",
+        "ranks" : {
+          "speed" : -2
+        },
+        "status" : "paralysis",
+        "types" : [
+          "normal"
+        ]
+      },
+      "level" : 1,
+      "move" : {
+        "category" : "special",
+        "id" : 486,
+        "powerType" : {
+          "variable" : "electroball"
+        },
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "item:Iron Ball"
     ]
   },
   {
@@ -988,6 +1787,287 @@
     ]
   },
   {
+    "description" : "からげんき(263): やけどでも物理半減を受けない（威力140）",
+    "expected" : {
+      "allDamages" : [
+        93,
+        93,
+        94,
+        96,
+        96,
+        97,
+        99,
+        100,
+        100,
+        102,
+        103,
+        105,
+        105,
+        106,
+        108,
+        109
+      ],
+      "isImmune" : false,
+      "maxDamage" : 109,
+      "minDamage" : 93,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_facade_burn_no_halving",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "burn",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 263,
+        "power" : 140,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "burn"
+    ]
+  },
+  {
+    "description" : "からげんき比較用: ほかの物理技はやけどで半減（威力140）",
+    "expected" : {
+      "allDamages" : [
+        46,
+        46,
+        47,
+        48,
+        48,
+        48,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        52,
+        53,
+        54,
+        54
+      ],
+      "isImmune" : false,
+      "maxDamage" : 54,
+      "minDamage" : 46,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_facade_off_burn_halved",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "status" : "burn",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 140,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "burn"
+    ]
+  },
+  {
+    "description" : "しんぴのつるぎ比較用: ほかの特殊技は相手のとくぼうで計算する",
+    "expected" : {
+      "allDamages" : [
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        32
+      ],
+      "isImmune" : false,
+      "maxDamage" : 32,
+      "minDamage" : 27,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_fighting_special_uses_spdef",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 50,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 150,
+          "speed" : 100
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 85,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "psyshock"
+    ]
+  },
+  {
+    "description" : "じたばた(175): 残りHP 7/192 では威力200",
+    "expected" : {
+      "allDamages" : [
+        132,
+        133,
+        135,
+        136,
+        138,
+        139,
+        141,
+        142,
+        144,
+        145,
+        147,
+        148,
+        150,
+        151,
+        153,
+        156
+      ],
+      "isImmune" : false,
+      "maxDamage" : 156,
+      "minDamage" : 132,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_flail_below_boundary",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 95,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "evs" : {
+          "hp" : 22
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "attackerHPRatio" : 0.036458333333333336
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 175,
+        "powerType" : {
+          "variable" : "flail"
+        },
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "hp_dependent"
+    ]
+  },
+  {
     "description" : "じたばた(175): HP満タンでは最低威力20",
     "expected" : {
       "allDamages" : [
@@ -1030,6 +2110,80 @@
       },
       "context" : {
 
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 175,
+        "powerType" : {
+          "variable" : "flail"
+        },
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "hp_dependent"
+    ]
+  },
+  {
+    "description" : "じたばた(175): 残りHP 8/192 は境目の整数判定で威力150",
+    "expected" : {
+      "allDamages" : [
+        100,
+        100,
+        102,
+        103,
+        105,
+        106,
+        106,
+        108,
+        109,
+        111,
+        112,
+        112,
+        114,
+        115,
+        117,
+        118
+      ],
+      "isImmune" : false,
+      "maxDamage" : 118,
+      "minDamage" : 100,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_flail_integer_boundary",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 95,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "evs" : {
+          "hp" : 22
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "attackerHPRatio" : 0.041666666666666664
       },
       "defender" : {
         "baseStats" : {
@@ -1765,6 +2919,151 @@
     ]
   },
   {
+    "description" : "ジャイロボール(360): くろいてっきゅうで下がった素早さで威力を決める",
+    "expected" : {
+      "allDamages" : [
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        27,
+        28
+      ],
+      "isImmune" : false,
+      "maxDamage" : 28,
+      "minDamage" : 23,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_gyro_ball_iron_ball",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Iron Ball",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 360,
+        "powerType" : {
+          "variable" : "gyroball"
+        },
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "item:Iron Ball"
+    ]
+  },
+  {
+    "description" : "ジャイロボール(360): くろいてっきゅうなしの比較用",
+    "expected" : {
+      "allDamages" : [
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        15
+      ],
+      "isImmune" : false,
+      "maxDamage" : 15,
+      "minDamage" : 12,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_gyro_ball_no_iron_ball",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 360,
+        "powerType" : {
+          "variable" : "gyroball"
+        },
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "item:Iron Ball"
+    ]
+  },
+  {
     "description" : "ジャイロボール(360): 自分が遅いほど高威力",
     "expected" : {
       "allDamages" : [
@@ -1833,6 +3132,222 @@
     "tags" : [
       "special_move",
       "speed_dependent"
+    ]
+  },
+  {
+    "description" : "ジャイロボール(360): 自分の素早さが0なら威力1",
+    "expected" : {
+      "allDamages" : [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "isImmune" : false,
+      "maxDamage" : 2,
+      "minDamage" : 1,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_gyro_ball_zero_speed",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 5
+        },
+        "item" : "Iron Ball",
+        "ranks" : {
+          "speed" : -2
+        },
+        "status" : "paralysis",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "level" : 1,
+      "move" : {
+        "category" : "physical",
+        "id" : 360,
+        "powerType" : {
+          "variable" : "gyroball"
+        },
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "speed_dependent",
+      "item:Iron Ball"
+    ]
+  },
+  {
+    "description" : "ハードプレス(912): 相手のHP満タンで威力100",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_hard_press_full_hp",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 912,
+        "power" : 0,
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "hp_dependent"
+    ]
+  },
+  {
+    "description" : "ハードプレス(912): 相手のHP50%で威力50（HP実数値180で割り切れる構成）",
+    "expected" : {
+      "allDamages" : [
+        22,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        27
+      ],
+      "isImmune" : false,
+      "maxDamage" : 27,
+      "minDamage" : 22,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_hard_press_half_hp",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderHPRatio" : 0.5
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 105,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 912,
+        "power" : 0,
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "hp_dependent"
     ]
   },
   {
@@ -2328,6 +3843,143 @@
     ]
   },
   {
+    "description" : "ナイトヘッド(101): レベル分（50）の固定ダメージ",
+    "expected" : {
+      "allDamages" : [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "isImmune" : false,
+      "maxDamage" : 50,
+      "minDamage" : 50,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_night_shade_level",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 101,
+        "type" : "ghost"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "fixed_damage"
+    ]
+  },
+  {
+    "description" : "ナイトヘッド(101): ノーマルには無効",
+    "expected" : {
+      "allDamages" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "isImmune" : true,
+      "maxDamage" : 0,
+      "minDamage" : 0,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_night_shade_normal_immune",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 101,
+        "type" : "ghost"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "fixed_damage",
+      "immunity"
+    ]
+  },
+  {
     "description" : "つけあがる(681): 上昇段階2で威力60",
     "expected" : {
       "allDamages" : [
@@ -2463,6 +4115,77 @@
     "tags" : [
       "special_move",
       "terrain"
+    ]
+  },
+  {
+    "description" : "サイコファング(706): リフレクターを壊してから当たる",
+    "expected" : {
+      "allDamages" : [
+        38,
+        38,
+        39,
+        39,
+        40,
+        40,
+        40,
+        41,
+        41,
+        42,
+        42,
+        43,
+        43,
+        44,
+        44,
+        45
+      ],
+      "isImmune" : false,
+      "maxDamage" : 45,
+      "minDamage" : 38,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_psychic_fangs_reflect",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderSide" : {
+          "isReflect" : true
+        }
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 706,
+        "power" : 85,
+        "type" : "psychic"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "walls"
     ]
   },
   {
@@ -2882,6 +4605,360 @@
     ]
   },
   {
+    "description" : "レイジングブル(873): ほかのポケモンではノーマルのまま",
+    "expected" : {
+      "allDamages" : [
+        40,
+        41,
+        41,
+        42,
+        42,
+        43,
+        43,
+        44,
+        44,
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48
+      ],
+      "isImmune" : false,
+      "maxDamage" : 48,
+      "minDamage" : 40,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_raging_bull_other_species",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "fighting"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 873,
+        "power" : 90,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move"
+    ]
+  },
+  {
+    "description" : "レイジングブル(873): パルデアのケンタロス(かくとう)ではかくとうタイプ",
+    "expected" : {
+      "allDamages" : [
+        120,
+        122,
+        122,
+        126,
+        126,
+        128,
+        128,
+        132,
+        132,
+        134,
+        134,
+        138,
+        138,
+        140,
+        140,
+        144
+      ],
+      "isImmune" : false,
+      "maxDamage" : 144,
+      "minDamage" : 120,
+      "typeEffectiveness" : 2
+    },
+    "id" : "special_raging_bull_paldea_fighting",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "speciesId" : 10250,
+        "types" : [
+          "fighting"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 873,
+        "power" : 90,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move"
+    ]
+  },
+  {
+    "description" : "レイジングブル(873): リフレクターを壊してから当たる",
+    "expected" : {
+      "allDamages" : [
+        40,
+        41,
+        41,
+        42,
+        42,
+        43,
+        43,
+        44,
+        44,
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48
+      ],
+      "isImmune" : false,
+      "maxDamage" : 48,
+      "minDamage" : 40,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_raging_bull_paldea_fire_reflect",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "speciesId" : 10251,
+        "types" : [
+          "fighting"
+        ]
+      },
+      "context" : {
+        "defenderSide" : {
+          "isReflect" : true
+        }
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 873,
+        "power" : 90,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "walls"
+    ]
+  },
+  {
+    "description" : "レイジングブル(873): パルデアのケンタロス(みず)ではみずタイプ",
+    "expected" : {
+      "allDamages" : [
+        80,
+        82,
+        82,
+        84,
+        84,
+        86,
+        86,
+        88,
+        88,
+        90,
+        90,
+        92,
+        92,
+        94,
+        94,
+        96
+      ],
+      "isImmune" : false,
+      "maxDamage" : 96,
+      "minDamage" : 80,
+      "typeEffectiveness" : 2
+    },
+    "id" : "special_raging_bull_paldea_water",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "speciesId" : 10252,
+        "types" : [
+          "fighting"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "fire"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 873,
+        "power" : 90,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "special_move"
+    ]
+  },
+  {
+    "description" : "かわらわり比較用: ほかの技はリフレクターで減る",
+    "expected" : {
+      "allDamages" : [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "isImmune" : false,
+      "maxDamage" : 1,
+      "minDamage" : 1,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_reflect_small_without_breaker",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 5,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderSide" : {
+          "isReflect" : true
+        }
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 200,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "evs" : {
+          "defense" : 32
+        },
+        "ranks" : {
+          "defense" : 6
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 75,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "walls"
+    ]
+  },
+  {
     "description" : "きしかいせい(179): HP残量が少ないほど高威力",
     "expected" : {
       "allDamages" : [
@@ -3022,6 +5099,357 @@
     ]
   },
   {
+    "description" : "カタストロフィ(877): タイプ相性の倍率は掛からない（フェアリー相手）",
+    "expected" : {
+      "allDamages" : [
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87
+      ],
+      "isImmune" : false,
+      "maxDamage" : 87,
+      "minDamage" : 87,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_ruination_fairy_no_multiplier",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "fairy"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 877,
+        "power" : 1,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "fixed_damage",
+      "hp_dependent"
+    ]
+  },
+  {
+    "description" : "カタストロフィ(877): 相手の残りHPの半分",
+    "expected" : {
+      "allDamages" : [
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87
+      ],
+      "isImmune" : false,
+      "maxDamage" : 87,
+      "minDamage" : 87,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_ruination_full_hp",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 877,
+        "power" : 1,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "fixed_damage",
+      "hp_dependent"
+    ]
+  },
+  {
+    "description" : "カタストロフィ(877): 相手の残りHP50%の半分（HP実数値180で割り切れる構成）",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "isImmune" : false,
+      "maxDamage" : 45,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_ruination_half_hp",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderHPRatio" : 0.5
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 105,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 877,
+        "power" : 1,
+        "type" : "dark"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "fixed_damage",
+      "hp_dependent"
+    ]
+  },
+  {
+    "description" : "せいなるつるぎ(533): 相手のぼうぎょ低下も無視する",
+    "expected" : {
+      "allDamages" : [
+        40,
+        41,
+        41,
+        42,
+        42,
+        43,
+        43,
+        44,
+        44,
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48
+      ],
+      "isImmune" : false,
+      "maxDamage" : 48,
+      "minDamage" : 40,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_sacred_sword_ignores_defense_drop",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "ranks" : {
+          "defense" : -2
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 533,
+        "power" : 90,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "rank"
+    ]
+  },
+  {
+    "description" : "しんぴのつるぎ(548): 特殊技だが相手のぼうぎょで計算する",
+    "expected" : {
+      "allDamages" : [
+        64,
+        65,
+        66,
+        66,
+        67,
+        68,
+        69,
+        69,
+        70,
+        71,
+        72,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "isImmune" : false,
+      "maxDamage" : 76,
+      "minDamage" : 64,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_secret_sword_defense",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 50,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 150,
+          "speed" : 100
+        },
+        "types" : [
+          "water"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 548,
+        "power" : 85,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "psyshock"
+    ]
+  },
+  {
     "description" : "ちきゅうなげ(69): ゴーストには無効",
     "expected" : {
       "allDamages" : [
@@ -3158,6 +5586,77 @@
     "tags" : [
       "special_move",
       "fixed_damage"
+    ]
+  },
+  {
+    "description" : "ちきゅうなげ(69): きもったまならゴーストにも当たる",
+    "expected" : {
+      "allDamages" : [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "isImmune" : false,
+      "maxDamage" : 50,
+      "minDamage" : 50,
+      "typeEffectiveness" : 1
+    },
+    "id" : "special_seismic_toss_scrappy_ghost",
+    "input" : {
+      "attacker" : {
+        "ability" : "Scrappy",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "ghost"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 69,
+        "powerType" : "fixedDamage",
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "special_move",
+      "fixed_damage",
+      "ability:Scrappy"
     ]
   },
   {
