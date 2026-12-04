@@ -1,28 +1,1717 @@
 [
   {
-    "description" : "エレキフィールド: でんき技1.3倍",
+    "description" : "エレキフィールド: ふうせん を持つ攻撃側は浮いているので補正なし",
     "expected" : {
       "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_electric_air_balloon_attacker",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Air Balloon",
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "item",
+      "item:Air Balloon"
+    ]
+  },
+  {
+    "description" : "エレキフィールド: ひこうタイプの攻撃側は浮いているので でんき技は補正なし",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_electric_flying_attacker",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "flying"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "エレキフィールド + じゅうりょく: ひこうタイプも接地して 1.3 倍",
+    "expected" : {
+      "allDamages" : [
+        57,
         58,
         59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63,
+        63,
+        64,
+        65,
+        65,
+        66,
+        67,
+        68
+      ],
+      "isImmune" : false,
+      "maxDamage" : 68,
+      "minDamage" : 57,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_electric_flying_attacker_gravity",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "flying"
+        ]
+      },
+      "context" : {
+        "isGravity" : true,
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "gravity"
+    ]
+  },
+  {
+    "description" : "エレキフィールド: くろいてっきゅう を持つ ひこうタイプは接地して 1.3 倍",
+    "expected" : {
+      "allDamages" : [
+        57,
+        58,
+        59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63,
+        63,
+        64,
+        65,
+        65,
+        66,
+        67,
+        68
+      ],
+      "isImmune" : false,
+      "maxDamage" : 68,
+      "minDamage" : 57,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_electric_flying_attacker_iron_ball",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Iron Ball",
+        "types" : [
+          "flying"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "item",
+      "item:Iron Ball"
+    ]
+  },
+  {
+    "description" : "エレキフィールド: ふゆう の攻撃側は浮いているので補正なし",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_electric_levitate_attacker",
+    "input" : {
+      "attacker" : {
+        "ability" : "Levitate",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "ability:Levitate"
+    ]
+  },
+  {
+    "description" : "ワイドフォース(797): 攻撃側が浮いていれば サイコフィールドでも補正なし・単体技のまま",
+    "expected" : {
+      "allDamages" : [
+        54,
+        54,
+        55,
+        55,
+        57,
+        57,
+        58,
+        58,
+        58,
         60,
         60,
         61,
-        62,
-        62,
+        61,
         63,
-        64,
-        64,
-        65,
-        66,
-        66,
-        67,
-        68,
-        69
+        63,
+        64
       ],
       "isImmune" : false,
-      "maxDamage" : 69,
-      "minDamage" : 58,
+      "maxDamage" : 64,
+      "minDamage" : 54,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_expanding_force_doubles_floating_attacker",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Air Balloon",
+        "types" : [
+          "psychic"
+        ]
+      },
+      "context" : {
+        "isDoubleBattle" : true,
+        "terrain" : "psychic"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 797,
+        "power" : 80,
+        "type" : "psychic"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "doubles",
+      "item",
+      "item:Air Balloon"
+    ]
+  },
+  {
+    "description" : "ワイドフォース(797): フィールドなしのダブルは単体技のまま（0.75 倍なし）",
+    "expected" : {
+      "allDamages" : [
+        54,
+        54,
+        55,
+        55,
+        57,
+        57,
+        58,
+        58,
+        58,
+        60,
+        60,
+        61,
+        61,
+        63,
+        63,
+        64
+      ],
+      "isImmune" : false,
+      "maxDamage" : 64,
+      "minDamage" : 54,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_expanding_force_doubles_no_terrain",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "psychic"
+        ]
+      },
+      "context" : {
+        "isDoubleBattle" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 797,
+        "power" : 80,
+        "type" : "psychic"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "doubles"
+    ]
+  },
+  {
+    "description" : "ワイドフォース(797): サイコフィールドのダブルで 1.5 倍、相手全体が対象になり 0.75 倍",
+    "expected" : {
+      "allDamages" : [
+        76,
+        78,
+        79,
+        79,
+        81,
+        81,
+        82,
+        84,
+        84,
+        85,
+        85,
+        87,
+        88,
+        88,
+        90,
+        91
+      ],
+      "isImmune" : false,
+      "maxDamage" : 91,
+      "minDamage" : 76,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_expanding_force_doubles_spread",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "psychic"
+        ]
+      },
+      "context" : {
+        "isDoubleBattle" : true,
+        "terrain" : "psychic"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 797,
+        "power" : 80,
+        "type" : "psychic"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "doubles"
+    ]
+  },
+  {
+    "description" : "グラスフィールド + じゅうりょく: じしん(89) は ひこうタイプに等倍で当たり、接地しているので半減",
+    "expected" : {
+      "allDamages" : [
+        22,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        27
+      ],
+      "isImmune" : false,
+      "maxDamage" : 27,
+      "minDamage" : 22,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_grassy_earthquake_gravity_flying",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isGravity" : true,
+        "terrain" : "grassy"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 89,
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "gravity"
+    ]
+  },
+  {
+    "description" : "グラスフィールド: かたやぶり の じしん(89) は ふゆう の相手に当たり、接地しているので半減",
+    "expected" : {
+      "allDamages" : [
+        22,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        27
+      ],
+      "isImmune" : false,
+      "maxDamage" : 27,
+      "minDamage" : 22,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_grassy_earthquake_levitate_mold_breaker",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "grassy"
+      },
+      "defender" : {
+        "ability" : "Levitate",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 89,
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "ability:Levitate",
+      "ability:Mold Breaker"
+    ]
+  },
+  {
+    "description" : "じゅうりょく: ふうせん を持つ相手にも じめん技が当たる",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_gravity_air_balloon",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isGravity" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Air Balloon",
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "gravity",
+      "item",
+      "item:Air Balloon"
+    ]
+  },
+  {
+    "description" : "じゅうりょく: ひこうタイプぶんは等倍、ほのお には効果抜群で 2 倍",
+    "expected" : {
+      "allDamages" : [
+        90,
+        90,
+        92,
+        92,
+        94,
+        94,
+        96,
+        96,
+        98,
+        98,
+        100,
+        100,
+        102,
+        102,
+        104,
+        106
+      ],
+      "isImmune" : false,
+      "maxDamage" : 106,
+      "minDamage" : 90,
+      "typeEffectiveness" : 2
+    },
+    "id" : "grounding_gravity_ground_vs_fire_flying",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isGravity" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "fire",
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "gravity"
+    ]
+  },
+  {
+    "description" : "じゅうりょく + くろいてっきゅう: じゅうりょく が先で、ほのお には 2 倍のまま",
+    "expected" : {
+      "allDamages" : [
+        90,
+        90,
+        92,
+        92,
+        94,
+        94,
+        96,
+        96,
+        98,
+        98,
+        100,
+        100,
+        102,
+        102,
+        104,
+        106
+      ],
+      "isImmune" : false,
+      "maxDamage" : 106,
+      "minDamage" : 90,
+      "typeEffectiveness" : 2
+    },
+    "id" : "grounding_gravity_iron_ball_ground_vs_fire_flying",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isGravity" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Iron Ball",
+        "types" : [
+          "fire",
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "gravity",
+      "item",
+      "item:Iron Ball"
+    ]
+  },
+  {
+    "description" : "じゅうりょく: ふゆう の相手にも じめん技が当たる",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_gravity_levitate",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isGravity" : true
+      },
+      "defender" : {
+        "ability" : "Levitate",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "gravity",
+      "ability:Levitate"
+    ]
+  },
+  {
+    "description" : "じゅうりょく なし: ほのお・ひこう への じめん技は無効",
+    "expected" : {
+      "allDamages" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "isImmune" : true,
+      "maxDamage" : 0,
+      "minDamage" : 0,
+      "typeEffectiveness" : 0
+    },
+    "id" : "grounding_ground_vs_fire_flying",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "fire",
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "immunity"
+    ]
+  },
+  {
+    "description" : "くろいてっきゅう を持つ ほのお・ひこう への じめん技は全体で等倍",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_iron_ball_ground_vs_fire_flying",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Iron Ball",
+        "types" : [
+          "fire",
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "item",
+      "item:Iron Ball"
+    ]
+  },
+  {
+    "description" : "くろいてっきゅう を持つ ふゆう の相手にも じめん技が当たる",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_iron_ball_levitate",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Levitate",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Iron Ball",
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "item",
+      "item:Iron Ball",
+      "ability:Levitate"
+    ]
+  },
+  {
+    "description" : "ミストフィールド: 浮いている ひこうタイプへの ドラゴン技は半減しない",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_misty_dragon_flying_defender",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "misty"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "dragon"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "ミストフィールド: ふゆう の相手への ドラゴン技は半減しない",
+    "expected" : {
+      "allDamages" : [
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
+      ],
+      "isImmune" : false,
+      "maxDamage" : 53,
+      "minDamage" : 45,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_misty_dragon_levitate_defender",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "misty"
+      },
+      "defender" : {
+        "ability" : "Levitate",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "dragon"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "ability:Levitate"
+    ]
+  },
+  {
+    "description" : "ミストフィールド: かたやぶり で ふゆう が無視されると接地して ドラゴン技は半減",
+    "expected" : {
+      "allDamages" : [
+        22,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        27
+      ],
+      "isImmune" : false,
+      "maxDamage" : 27,
+      "minDamage" : 22,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_misty_dragon_levitate_mold_breaker",
+    "input" : {
+      "attacker" : {
+        "ability" : "Mold Breaker",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "misty"
+      },
+      "defender" : {
+        "ability" : "Levitate",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "dragon"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain",
+      "ability:Levitate",
+      "ability:Mold Breaker"
+    ]
+  },
+  {
+    "description" : "ライジングボルト(804): 浮いている相手には エレキフィールドでも威力 2 倍にならない",
+    "expected" : {
+      "allDamages" : [
+        80,
+        82,
+        82,
+        84,
+        84,
+        86,
+        86,
+        88,
+        88,
+        90,
+        90,
+        92,
+        92,
+        94,
+        94,
+        96
+      ],
+      "isImmune" : false,
+      "maxDamage" : 96,
+      "minDamage" : 80,
+      "typeEffectiveness" : 2
+    },
+    "id" : "grounding_rising_voltage_flying_defender",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "flying"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 804,
+        "power" : 70,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "アイアンローラー(798): フィールドが無ければ失敗してダメージ 0",
+    "expected" : {
+      "allDamages" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "isImmune" : true,
+      "maxDamage" : 0,
+      "minDamage" : 0,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_steel_roller_no_terrain",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 798,
+        "power" : 130,
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "アイアンローラー(798): フィールドがあれば当たる（はがね技なのでフィールドの補正はなし）",
+    "expected" : {
+      "allDamages" : [
+        57,
+        58,
+        59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63,
+        63,
+        64,
+        65,
+        65,
+        66,
+        67,
+        68
+      ],
+      "isImmune" : false,
+      "maxDamage" : 68,
+      "minDamage" : 57,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_steel_roller_terrain",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 798,
+        "power" : 130,
+        "type" : "steel"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "だいちのはどう(805): 攻撃側が浮いていればノーマルのまま威力 50",
+    "expected" : {
+      "allDamages" : [
+        22,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        27
+      ],
+      "isImmune" : false,
+      "maxDamage" : 27,
+      "minDamage" : 22,
+      "typeEffectiveness" : 1
+    },
+    "id" : "grounding_terrain_pulse_flying_attacker",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "flying"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "id" : 805,
+        "power" : 50,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "grounding",
+      "terrain"
+    ]
+  },
+  {
+    "description" : "エレキフィールド: でんき技1.3倍",
+    "expected" : {
+      "allDamages" : [
+        57,
+        58,
+        59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63,
+        63,
+        64,
+        65,
+        65,
+        66,
+        67,
+        68
+      ],
+      "isImmune" : false,
+      "maxDamage" : 68,
+      "minDamage" : 57,
       "typeEffectiveness" : 1
     },
     "id" : "terrain_electric_boost",
@@ -137,26 +1826,26 @@
     "description" : "グラスフィールド: くさ技1.3倍",
     "expected" : {
       "allDamages" : [
+        57,
         58,
         59,
-        60,
+        59,
         60,
         61,
-        62,
+        61,
         62,
         63,
-        64,
+        63,
         64,
         65,
-        66,
+        65,
         66,
         67,
-        68,
-        69
+        68
       ],
       "isImmune" : false,
-      "maxDamage" : 69,
-      "minDamage" : 58,
+      "maxDamage" : 68,
+      "minDamage" : 57,
       "typeEffectiveness" : 1
     },
     "id" : "terrain_grassy_boost",
@@ -205,10 +1894,6 @@
     "expected" : {
       "allDamages" : [
         22,
-        22,
-        22,
-        22,
-        23,
         23,
         23,
         23,
@@ -219,10 +1904,14 @@
         25,
         25,
         25,
-        26
+        25,
+        26,
+        26,
+        26,
+        27
       ],
       "isImmune" : false,
-      "maxDamage" : 26,
+      "maxDamage" : 27,
       "minDamage" : 22,
       "typeEffectiveness" : 1
     },
@@ -338,26 +2027,26 @@
     "description" : "サイコフィールド: エスパー技1.3倍",
     "expected" : {
       "allDamages" : [
+        57,
         58,
         59,
-        60,
+        59,
         60,
         61,
-        62,
+        61,
         62,
         63,
-        64,
+        63,
         64,
         65,
-        66,
+        65,
         66,
         67,
-        68,
-        69
+        68
       ],
       "isImmune" : false,
-      "maxDamage" : 69,
-      "minDamage" : 58,
+      "maxDamage" : 68,
+      "minDamage" : 57,
       "typeEffectiveness" : 1
     },
     "id" : "terrain_psychic_boost",

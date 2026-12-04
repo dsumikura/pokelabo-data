@@ -278,6 +278,75 @@
     ]
   },
   {
+    "description" : "アナライズ: 後攻でなければ補正なし",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_analytic_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Analytic",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Analytic"
+    ]
+  },
+  {
     "description" : "アナライズ比較用: 特性なしの同条件",
     "expected" : {
       "allDamages" : [
@@ -347,7 +416,7 @@
     ]
   },
   {
-    "description" : "アナライズ: 威力1.3倍（実装では常時適用）",
+    "description" : "アナライズ: 後攻のとき威力1.3倍",
     "expected" : {
       "allDamages" : [
         85,
@@ -389,7 +458,7 @@
         ]
       },
       "context" : {
-
+        "attackerMovesLast" : true
       },
       "defender" : {
         "baseStats" : {
@@ -1185,32 +1254,32 @@
     ]
   },
   {
-    "description" : "エレキメイカー: フィールドなしでもエレキ扱いででんき技ブースト",
+    "description" : "エレキメイカー: フィールドなしなら持ち主でもでんき技は補正なし",
     "expected" : {
       "allDamages" : [
-        58,
-        59,
-        60,
-        60,
-        61,
-        62,
-        62,
-        63,
-        64,
-        64,
-        65,
-        66,
-        66,
-        67,
-        68,
-        69
+        45,
+        45,
+        46,
+        46,
+        47,
+        47,
+        48,
+        48,
+        49,
+        49,
+        50,
+        50,
+        51,
+        51,
+        52,
+        53
       ],
       "isImmune" : false,
-      "maxDamage" : 69,
-      "minDamage" : 58,
+      "maxDamage" : 53,
+      "minDamage" : 45,
       "typeEffectiveness" : 1
     },
-    "id" : "ability_atk_electric_surge_on",
+    "id" : "ability_atk_electric_surge_no_terrain",
     "input" : {
       "attacker" : {
         "ability" : "Electric Surge",
@@ -1251,7 +1320,77 @@
     "tags" : [
       "ability",
       "ability:Electric Surge",
-      "weather_override"
+      "terrain"
+    ]
+  },
+  {
+    "description" : "エレキメイカー: 画面で選ばれたエレキフィールドででんき技ブースト",
+    "expected" : {
+      "allDamages" : [
+        57,
+        58,
+        59,
+        59,
+        60,
+        61,
+        61,
+        62,
+        63,
+        63,
+        64,
+        65,
+        65,
+        66,
+        67,
+        68
+      ],
+      "isImmune" : false,
+      "maxDamage" : 68,
+      "minDamage" : 57,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_electric_surge_on",
+    "input" : {
+      "attacker" : {
+        "ability" : "Electric Surge",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "terrain" : "electric"
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "special",
+        "power" : 100,
+        "type" : "electric"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Electric Surge",
+      "terrain"
     ]
   },
   {
@@ -3068,26 +3207,26 @@
     "description" : "すりぬけ比較用: 特性なしではリフレクターで半減",
     "expected" : {
       "allDamages" : [
+        33,
+        33,
         34,
         34,
         35,
         35,
-        35,
-        35,
+        36,
+        36,
         36,
         36,
         37,
         37,
-        38,
-        38,
         38,
         38,
         39,
-        40
+        39
       ],
       "isImmune" : false,
-      "maxDamage" : 40,
-      "minDamage" : 34,
+      "maxDamage" : 39,
+      "minDamage" : 33,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_infiltrator_off_baseline",
@@ -5064,268 +5203,48 @@
     ]
   },
   {
-    "description" : "おやこあい: 2発合成分布（16×16=256ロール、2発目は威力0.25倍）",
+    "description" : "おやこあい: 親と子の 2 発（子は基本ダメージ 0.25 倍、乱数は発ごとに独立）",
     "expected" : {
-      "allDamages" : [
-        83,
-        83,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        85,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        86,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        87,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        88,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        89,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        91,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        93,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        94,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        95,
-        96,
-        96,
-        96,
-        96,
-        96,
-        96,
-        96,
-        96,
-        96,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        97,
-        98,
-        98,
-        98,
-        98,
-        98,
-        98,
-        98,
-        99,
-        100
+      "hitDamages" : [
+        [
+          67,
+          67,
+          69,
+          69,
+          70,
+          70,
+          72,
+          72,
+          73,
+          73,
+          75,
+          75,
+          76,
+          76,
+          78,
+          79
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19
+        ]
       ],
       "isImmune" : false,
-      "maxDamage" : 100,
+      "maxDamage" : 98,
       "minDamage" : 83,
       "typeEffectiveness" : 1
     },
@@ -5371,76 +5290,7 @@
       "ability",
       "ability:Parental Bond",
       "parental_bond",
-      "multi_hit"
-    ]
-  },
-  {
-    "description" : "おやこあい2発目フラグ単独: 威力0.25倍で単発計算",
-    "expected" : {
-      "allDamages" : [
-        16,
-        18,
-        18,
-        18,
-        18,
-        18,
-        18,
-        18,
-        19,
-        19,
-        19,
-        19,
-        19,
-        19,
-        19,
-        21
-      ],
-      "isImmune" : false,
-      "maxDamage" : 21,
-      "minDamage" : 16,
-      "typeEffectiveness" : 1
-    },
-    "id" : "ability_atk_parental_bond_flag_manual",
-    "input" : {
-      "attacker" : {
-        "baseStats" : {
-          "attack" : 120,
-          "defense" : 100,
-          "hp" : 100,
-          "spAttack" : 120,
-          "spDefense" : 100,
-          "speed" : 100
-        },
-        "types" : [
-          "normal"
-        ]
-      },
-      "context" : {
-        "isParentalBondSecondHit" : true
-      },
-      "defender" : {
-        "baseStats" : {
-          "attack" : 100,
-          "defense" : 100,
-          "hp" : 100,
-          "spAttack" : 100,
-          "spDefense" : 100,
-          "speed" : 100
-        },
-        "types" : [
-          "normal"
-        ]
-      },
-      "move" : {
-        "category" : "physical",
-        "power" : 100,
-        "type" : "normal"
-      }
-    },
-    "tags" : [
-      "ability",
-      "ability:None",
-      "parental_bond",
+      "multi_hit",
       "ability:Parental Bond"
     ]
   },
@@ -6295,26 +6145,26 @@
     "description" : "クォークチャージ: エレキフィールド+最高能力とくこう+特殊で1.3倍",
     "expected" : {
       "allDamages" : [
+        106,
         107,
         108,
-        109,
         110,
+        111,
         112,
         113,
-        114,
         115,
+        116,
         117,
         118,
-        119,
         120,
+        121,
         122,
         123,
-        124,
-        126
+        125
       ],
       "isImmune" : false,
-      "maxDamage" : 126,
-      "minDamage" : 107,
+      "maxDamage" : 125,
+      "minDamage" : 106,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_quark_drive_on",
@@ -7702,26 +7552,26 @@
     "description" : "スナイパー: 急所ダメージ強化",
     "expected" : {
       "allDamages" : [
-        151,
+        150,
+        150,
         153,
         154,
-        156,
         157,
-        160,
+        159,
+        159,
         162,
         163,
-        165,
         166,
-        169,
+        168,
+        168,
         171,
         172,
-        174,
         175,
-        178
+        177
       ],
       "isImmune" : false,
-      "maxDamage" : 178,
-      "minDamage" : 151,
+      "maxDamage" : 177,
+      "minDamage" : 150,
       "typeEffectiveness" : 1
     },
     "id" : "ability_atk_sniper_on",
@@ -7979,6 +7829,75 @@
     ]
   },
   {
+    "description" : "はりこみ: 交代で出てきた相手でなければ補正なし",
+    "expected" : {
+      "allDamages" : [
+        67,
+        67,
+        69,
+        69,
+        70,
+        70,
+        72,
+        72,
+        73,
+        73,
+        75,
+        75,
+        76,
+        76,
+        78,
+        79
+      ],
+      "isImmune" : false,
+      "maxDamage" : 79,
+      "minDamage" : 67,
+      "typeEffectiveness" : 1
+    },
+    "id" : "ability_atk_stakeout_off",
+    "input" : {
+      "attacker" : {
+        "ability" : "Stakeout",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "ability",
+      "ability:Stakeout"
+    ]
+  },
+  {
     "description" : "はりこみ比較用: 特性なしの同条件",
     "expected" : {
       "allDamages" : [
@@ -8048,7 +7967,7 @@
     ]
   },
   {
-    "description" : "はりこみ: 威力2倍（実装では常時適用）",
+    "description" : "はりこみ: 交代で出てきた相手には攻撃2倍",
     "expected" : {
       "allDamages" : [
         132,
@@ -8090,7 +8009,7 @@
         ]
       },
       "context" : {
-
+        "defenderSwitchedIn" : true
       },
       "defender" : {
         "baseStats" : {

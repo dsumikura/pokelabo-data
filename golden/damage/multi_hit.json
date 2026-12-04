@@ -1,0 +1,2121 @@
+[
+  {
+    "description" : "連続技(2-5回): 5 発ぶんを発ごとに持つ",
+    "expected" : {
+      "hitDamages" : [
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 105,
+      "minDamage" : 80,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_five_hits",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 5,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit"
+    ]
+  },
+  {
+    "description" : "半減きのみ: 最初に当たった 1 発だけ半減し、以後の発には掛からない",
+    "expected" : {
+      "hitDamages" : [
+        [
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14
+        ],
+        [
+          22,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          28
+        ],
+        [
+          22,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          28
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 70,
+      "minDamage" : 55,
+      "typeEffectiveness" : 2
+    },
+    "id" : "multi_hit_half_berry_first_hit_only",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Yache Berry",
+        "types" : [
+          "dragon"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "ice"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "half_berry"
+    ]
+  },
+  {
+    "description" : "半減きのみ: 効果抜群でなければ発動せず、どの発も同じ",
+    "expected" : {
+      "hitDamages" : [
+        [
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 42,
+      "minDamage" : 33,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_half_berry_not_super_effective",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "item" : "Yache Berry",
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "ice"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "half_berry"
+    ]
+  },
+  {
+    "description" : "連続技: 2 発とも 16 通りを乱数の順で持つ（発ごとに独立な乱数）",
+    "expected" : {
+      "hitDamages" : [
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          25,
+          25,
+          25,
+          25,
+          25,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          25,
+          25,
+          25,
+          25,
+          25,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 56,
+      "minDamage" : 48,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_independent_rolls",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 2,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "fixed" : 2
+        },
+        "power" : 35,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit"
+    ]
+  },
+  {
+    "description" : "手動の半減きのみ: 最初の 1 発だけ半減",
+    "expected" : {
+      "hitDamages" : [
+        [
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14
+        ],
+        [
+          22,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          28
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 42,
+      "minDamage" : 33,
+      "typeEffectiveness" : 2
+    },
+    "id" : "multi_hit_manual_half_berry_first_hit_only",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "hasHalfBerry" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "dragon"
+        ]
+      },
+      "hitCount" : 2,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "ice"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "half_berry"
+    ]
+  },
+  {
+    "description" : "マルチスケイル: 満タンで受ける 1 発目だけ半減",
+    "expected" : {
+      "hitDamages" : [
+        [
+          8,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          10
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 31,
+      "minDamage" : 24,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_multiscale_first_hit_only",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Multiscale",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 2,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Multiscale"
+    ]
+  },
+  {
+    "description" : "マルチスケイル: 満タンでなければどの発も半減しない",
+    "expected" : {
+      "hitDamages" : [
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 42,
+      "minDamage" : 32,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_multiscale_not_full",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "defenderIsFullHP" : false
+      },
+      "defender" : {
+        "ability" : "Multiscale",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 2,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Multiscale"
+    ]
+  },
+  {
+    "description" : "おやこあい: 溜め技（あなをほる 91）には発動しない",
+    "expected" : {
+      "allDamages" : [
+        36,
+        36,
+        37,
+        37,
+        38,
+        38,
+        39,
+        39,
+        39,
+        40,
+        40,
+        41,
+        41,
+        42,
+        42,
+        43
+      ],
+      "isImmune" : false,
+      "maxDamage" : 43,
+      "minDamage" : 36,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_parental_bond_charge_move_excluded",
+    "input" : {
+      "attacker" : {
+        "ability" : "Parental Bond",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 91,
+        "power" : 80,
+        "type" : "ground"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "parental_bond",
+      "ability:Parental Bond"
+    ]
+  },
+  {
+    "description" : "おやこあい: 固定ダメージ技は親・子とも固定値（ちきゅうなげ 69 で 50・50）",
+    "expected" : {
+      "hitDamages" : [
+        [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 100,
+      "minDamage" : 100,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_parental_bond_fixed_damage",
+    "input" : {
+      "attacker" : {
+        "ability" : "Parental Bond",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "id" : 69,
+        "powerType" : "fixedDamage",
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "parental_bond",
+      "ability:Parental Bond",
+      "fixed_damage"
+    ]
+  },
+  {
+    "description" : "おやこあい: マルチスケイル は親の 1 発だけに掛かり、子には掛からない",
+    "expected" : {
+      "hitDamages" : [
+        [
+          33,
+          33,
+          34,
+          34,
+          35,
+          35,
+          36,
+          36,
+          36,
+          36,
+          37,
+          37,
+          38,
+          38,
+          39,
+          39
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 58,
+      "minDamage" : 49,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_parental_bond_multiscale_parent_only",
+    "input" : {
+      "attacker" : {
+        "ability" : "Parental Bond",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Multiscale",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "parental_bond",
+      "ability:Parental Bond",
+      "ability:Multiscale"
+    ]
+  },
+  {
+    "description" : "おやこあい: 元から連続する技には子が付かない（1 発ぶんの計算は 1 組）",
+    "expected" : {
+      "allDamages" : [
+        24,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        25,
+        27,
+        27,
+        27,
+        27,
+        27,
+        28
+      ],
+      "isImmune" : false,
+      "maxDamage" : 28,
+      "minDamage" : 24,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_parental_bond_natural_multi_hit",
+    "input" : {
+      "attacker" : {
+        "ability" : "Parental Bond",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "fixed" : 2
+        },
+        "power" : 35,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "parental_bond",
+      "ability:Parental Bond"
+    ]
+  },
+  {
+    "description" : "おやこあい: ダブルで複数の相手に当たる範囲技には発動しない",
+    "expected" : {
+      "allDamages" : [
+        51,
+        51,
+        51,
+        52,
+        52,
+        54,
+        54,
+        54,
+        55,
+        55,
+        57,
+        57,
+        57,
+        58,
+        58,
+        60
+      ],
+      "isImmune" : false,
+      "maxDamage" : 60,
+      "minDamage" : 51,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_parental_bond_spread_double",
+    "input" : {
+      "attacker" : {
+        "ability" : "Parental Bond",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isDoubleBattle" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "flags" : {
+          "isSpread" : true
+        },
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "parental_bond",
+      "ability:Parental Bond",
+      "spread"
+    ]
+  },
+  {
+    "description" : "おやこあい: ダブルでも相手が 1 体（シングルダメージ）なら発動する",
+    "expected" : {
+      "hitDamages" : [
+        [
+          67,
+          67,
+          69,
+          69,
+          70,
+          70,
+          72,
+          72,
+          73,
+          73,
+          75,
+          75,
+          76,
+          76,
+          78,
+          79
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 98,
+      "minDamage" : 83,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_parental_bond_spread_solo_target",
+    "input" : {
+      "attacker" : {
+        "ability" : "Parental Bond",
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+        "isDoubleBattle" : true,
+        "isSoloTarget" : true
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "move" : {
+        "category" : "physical",
+        "flags" : {
+          "isSpread" : true
+        },
+        "power" : 100,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "parental_bond",
+      "ability:Parental Bond",
+      "spread"
+    ]
+  },
+  {
+    "description" : "じきゅうりょく: ぼうぎょ +5 から 1 発で +6 になり、それ以上は上がらない",
+    "expected" : {
+      "hitDamages" : [
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 21,
+      "minDamage" : 18,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_stamina_capped",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Stamina",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "ranks" : {
+          "defense" : 5
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Stamina",
+      "rank"
+    ]
+  },
+  {
+    "description" : "じきゅうりょく: 1 発受けるごとに ぼうぎょ +1（物理技の 2 発目以降が下がる）",
+    "expected" : {
+      "hitDamages" : [
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          15
+        ],
+        [
+          9,
+          9,
+          9,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          12
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 48,
+      "minDamage" : 37,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_stamina_physical",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Stamina",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Stamina",
+      "rank"
+    ]
+  },
+  {
+    "description" : "じきゅうりょく: 特殊技は とくぼう を参照するので、上がった ぼうぎょ は効かない",
+    "expected" : {
+      "hitDamages" : [
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 63,
+      "minDamage" : 48,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_stamina_special",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Stamina",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "special",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Stamina",
+      "rank"
+    ]
+  },
+  {
+    "description" : "トリプルアクセル(813): 威力 20・40・60 の 3 発",
+    "expected" : {
+      "hitDamages" : [
+        [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          12
+        ],
+        [
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20,
+          20,
+          20,
+          20,
+          21,
+          21,
+          21,
+          21,
+          22
+        ],
+        [
+          27,
+          27,
+          27,
+          28,
+          28,
+          28,
+          29,
+          29,
+          29,
+          30,
+          30,
+          30,
+          31,
+          31,
+          31,
+          32
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 66,
+      "minDamage" : 55,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_triple_axel",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "fixed" : 3
+        },
+        "id" : 813,
+        "power" : 20,
+        "type" : "ice"
+      }
+    },
+    "tags" : [
+      "multi_hit"
+    ]
+  },
+  {
+    "description" : "トリプルアクセル(813): 2 発で止まれば威力 20・40",
+    "expected" : {
+      "hitDamages" : [
+        [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          12
+        ],
+        [
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20,
+          20,
+          20,
+          20,
+          21,
+          21,
+          21,
+          21,
+          22
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 34,
+      "minDamage" : 28,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_triple_axel_two_hits",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 2,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "fixed" : 3
+        },
+        "id" : 813,
+        "power" : 20,
+        "type" : "ice"
+      }
+    },
+    "tags" : [
+      "multi_hit"
+    ]
+  },
+  {
+    "description" : "トリプルキック(167): 威力 10・20・30 の 3 発",
+    "expected" : {
+      "hitDamages" : [
+        [
+          10,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          14
+        ],
+        [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          24
+        ],
+        [
+          28,
+          28,
+          28,
+          28,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          32,
+          32,
+          32,
+          32,
+          32,
+          34
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 72,
+      "minDamage" : 58,
+      "typeEffectiveness" : 2
+    },
+    "id" : "multi_hit_triple_kick",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "fixed" : 3
+        },
+        "id" : 167,
+        "power" : 10,
+        "type" : "fighting"
+      }
+    },
+    "tags" : [
+      "multi_hit"
+    ]
+  },
+  {
+    "description" : "くだけるよろい: 物理技を 1 発受けるごとに ぼうぎょ −1（2 発目以降が上がる）",
+    "expected" : {
+      "hitDamages" : [
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          25,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28,
+          28,
+          28,
+          28,
+          30,
+          30,
+          30,
+          30,
+          31
+        ],
+        [
+          33,
+          34,
+          34,
+          34,
+          36,
+          36,
+          36,
+          36,
+          37,
+          37,
+          37,
+          37,
+          39,
+          39,
+          39,
+          40
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 92,
+      "minDamage" : 74,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_weak_armor_physical",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Weak Armor",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "physical",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Weak Armor",
+      "rank"
+    ]
+  },
+  {
+    "description" : "くだけるよろい: 特殊技では ぼうぎょ が下がらず、どの発も同じ",
+    "expected" : {
+      "hitDamages" : [
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ],
+        [
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          21
+        ]
+      ],
+      "isImmune" : false,
+      "maxDamage" : 63,
+      "minDamage" : 48,
+      "typeEffectiveness" : 1
+    },
+    "id" : "multi_hit_weak_armor_special",
+    "input" : {
+      "attacker" : {
+        "baseStats" : {
+          "attack" : 120,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 120,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "context" : {
+
+      },
+      "defender" : {
+        "ability" : "Weak Armor",
+        "baseStats" : {
+          "attack" : 100,
+          "defense" : 100,
+          "hp" : 100,
+          "spAttack" : 100,
+          "spDefense" : 100,
+          "speed" : 100
+        },
+        "types" : [
+          "normal"
+        ]
+      },
+      "hitCount" : 3,
+      "move" : {
+        "category" : "special",
+        "hits" : {
+          "max" : 5,
+          "min" : 2
+        },
+        "power" : 25,
+        "type" : "normal"
+      }
+    },
+    "tags" : [
+      "multi_hit",
+      "ability:Weak Armor",
+      "rank"
+    ]
+  }
+]

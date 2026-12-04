@@ -1,6 +1,6 @@
 [
   {
-    "description" : "エレキメイカー×だいちのはどう×じしゃく: 上書きフィールド基準で実効タイプ=でんき → じしゃく1.2倍が乗る",
+    "description" : "エレキメイカー×だいちのはどう×じしゃく: エレキフィールドで実効タイプ=でんき → じしゃく1.2倍が乗る",
     "expected" : {
       "allDamages" : [
         69,
@@ -43,7 +43,7 @@
         ]
       },
       "context" : {
-
+        "terrain" : "electric"
       },
       "defender" : {
         "baseStats" : {

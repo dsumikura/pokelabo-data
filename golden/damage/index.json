@@ -13,28 +13,36 @@
       "name" : "stats.json"
     },
     {
-      "caseCount" : 35,
+      "caseCount" : 37,
       "name" : "context.json"
     },
     {
-      "caseCount" : 18,
+      "caseCount" : 42,
       "name" : "weather_terrain.json"
     },
     {
-      "caseCount" : 148,
+      "caseCount" : 150,
       "name" : "abilities_attacker.json"
     },
     {
-      "caseCount" : 75,
+      "caseCount" : 79,
       "name" : "abilities_defender.json"
     },
     {
-      "caseCount" : 64,
+      "caseCount" : 69,
       "name" : "items.json"
     },
     {
-      "caseCount" : 93,
+      "caseCount" : 112,
       "name" : "special_moves.json"
+    },
+    {
+      "caseCount" : 21,
+      "name" : "multi_hit.json"
+    },
+    {
+      "caseCount" : 23,
+      "name" : "carried_state.json"
     },
     {
       "caseCount" : 8,
@@ -46,8 +54,8 @@
     }
   ],
   "generator" : {
-    "generatedAt" : "2026-12-03T22:18:27Z",
-    "sourceCommit" : "a44707c"
+    "generatedAt" : "2026-12-04T07:27:23Z",
+    "sourceCommit" : "9160076"
   },
-  "schemaVersion" : 1
+  "schemaVersion" : 2
 }
