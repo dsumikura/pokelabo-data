@@ -499,7 +499,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -879,7 +879,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -2094,7 +2094,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -3221,7 +3221,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -3272,7 +3272,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -4465,7 +4465,7 @@
       "isBite": false,
       "isSlicing": false,
       "isBullet": false,
-      "isWind": false,
+      "isWind": true,
       "hasSecondaryEffect": false,
       "isPulse": false
     },
@@ -5849,7 +5849,7 @@
       "isSound": false,
       "isPunch": false,
       "isBite": false,
-      "isSlicing": false,
+      "isSlicing": true,
       "isBullet": false,
       "isWind": false,
       "hasSecondaryEffect": true,
@@ -6303,7 +6303,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -8268,7 +8268,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -10155,7 +10155,7 @@
       "isBite": false,
       "isSlicing": true,
       "isBullet": false,
-      "isWind": true,
+      "isWind": false,
       "hasSecondaryEffect": true,
       "isPulse": false
     },
@@ -11665,7 +11665,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -12066,7 +12066,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -13203,7 +13203,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "alwaysCritical": true,
       "isPulse": false
     },
@@ -13813,7 +13813,7 @@
       "isSound": false,
       "isPunch": false,
       "isBite": false,
-      "isSlicing": false,
+      "isSlicing": true,
       "isBullet": false,
       "isWind": false,
       "hasSecondaryEffect": false,
@@ -14446,7 +14446,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -14722,7 +14722,7 @@
       "isBite": false,
       "isSlicing": false,
       "isBullet": false,
-      "isWind": false,
+      "isWind": true,
       "hasSecondaryEffect": false,
       "isPulse": false
     },
@@ -15405,7 +15405,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -15480,7 +15480,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false,
       "isSpread": true
     },
@@ -18593,7 +18593,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -19623,7 +19623,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -19670,7 +19670,7 @@
       "isSound": false,
       "isPunch": false,
       "isBite": false,
-      "isSlicing": false,
+      "isSlicing": true,
       "isBullet": false,
       "isWind": false,
       "hasSecondaryEffect": false,
@@ -20153,7 +20153,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -20639,7 +20639,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": true,
+      "hasSecondaryEffect": false,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -20845,7 +20845,7 @@
       "isSlicing": true,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -20870,7 +20870,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -20944,7 +20944,7 @@
       "isBite": false,
       "isSlicing": false,
       "isBullet": false,
-      "isWind": false,
+      "isWind": true,
       "hasSecondaryEffect": false,
       "isPulse": false,
       "isSpread": true
@@ -21071,7 +21071,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21146,7 +21146,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21196,7 +21196,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21246,7 +21246,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21271,7 +21271,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21499,7 +21499,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21549,7 +21549,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21678,7 +21678,10 @@
       "isPulse": false
     },
     "powerType": "fixed",
-    "hitCount": "single",
+    "hitCount": {
+      "min": 1,
+      "max": 10
+    },
     "description": "1-10回連続で攻撃する。途中で外れると攻撃は終わる。"
   },
   {
@@ -21824,7 +21827,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false,
       "isSpread": true
     },
@@ -21951,7 +21954,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -21976,7 +21979,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -22049,7 +22052,7 @@
       "isSound": false,
       "isPunch": false,
       "isBite": false,
-      "isSlicing": false,
+      "isSlicing": true,
       "isBullet": false,
       "isWind": false,
       "hasSecondaryEffect": false,
@@ -22277,7 +22280,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -22302,7 +22305,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -22327,7 +22330,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -22381,7 +22384,9 @@
       "isPulse": false
     },
     "powerType": "fixed",
-    "hitCount": "single",
+    "hitCount": {
+      "fixed": 2
+    },
     "description": "2回連続で攻撃する。"
   },
   {
@@ -22472,7 +22477,7 @@
     "flags": {
       "isContact": true,
       "isSound": false,
-      "isPunch": false,
+      "isPunch": true,
       "isBite": false,
       "isSlicing": false,
       "isBullet": false,
@@ -22925,7 +22930,7 @@
       "isSound": false,
       "isPunch": false,
       "isBite": false,
-      "isSlicing": false,
+      "isSlicing": true,
       "isBullet": false,
       "isWind": false,
       "hasSecondaryEffect": false,
@@ -22950,7 +22955,7 @@
       "isSound": false,
       "isPunch": false,
       "isBite": false,
-      "isSlicing": false,
+      "isSlicing": true,
       "isBullet": false,
       "isWind": false,
       "hasSecondaryEffect": false,
@@ -23028,7 +23033,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
@@ -23128,7 +23133,7 @@
       "isSlicing": false,
       "isBullet": false,
       "isWind": false,
-      "hasSecondaryEffect": false,
+      "hasSecondaryEffect": true,
       "isPulse": false
     },
     "powerType": "fixed",
