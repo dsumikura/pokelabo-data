@@ -1,7 +1,7 @@
 {
   "source": "",
   "season": "M-9",
-  "generated_at": "2026-12-03T19:22:05+00:00",
+  "generated_at": "2026-12-05T00:42:54+00:00",
   "top_ranking": {
     "single": [
       "primarina",
@@ -100074,7 +100074,67 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 100.0
+            "pct": 68.3
+          },
+          {
+            "rank": 2,
+            "hp": 0,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 21.8
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 4.1
+          },
+          {
+            "rank": 4,
+            "hp": 0,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 3.7
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 1.2
+          },
+          {
+            "rank": 6,
+            "hp": 2,
+            "attack": 32,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 0.4
+          },
+          {
+            "rank": 7,
+            "hp": 4,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 29,
+            "pct": 0.4
           }
         ]
       },
@@ -100088,7 +100148,67 @@
             "spAttack": 0,
             "spDefense": 0,
             "speed": 32,
-            "pct": 100.0
+            "pct": 68.3
+          },
+          {
+            "rank": 2,
+            "hp": 0,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 21.8
+          },
+          {
+            "rank": 3,
+            "hp": 0,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 2,
+            "speed": 32,
+            "pct": 4.1
+          },
+          {
+            "rank": 4,
+            "hp": 0,
+            "attack": 32,
+            "defense": 1,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 32,
+            "pct": 3.7
+          },
+          {
+            "rank": 5,
+            "hp": 32,
+            "attack": 32,
+            "defense": 2,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 1.2
+          },
+          {
+            "rank": 6,
+            "hp": 2,
+            "attack": 32,
+            "defense": 32,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 0,
+            "pct": 0.4
+          },
+          {
+            "rank": 7,
+            "hp": 4,
+            "attack": 32,
+            "defense": 0,
+            "spAttack": 0,
+            "spDefense": 0,
+            "speed": 29,
+            "pct": 0.4
           }
         ]
       }
