@@ -1,6 +1,6 @@
 # pokelabo-data
 
-PokeLabo（iOS/Android）へ GitHub Pages 経由でゲームデータを配信するリポジトリ。
+PokeLabo（iOS）へゲームデータを配信するリポジトリ。アプリは main ブランチの raw ファイル（`raw.githubusercontent.com`）を直接読む。
 アプリは起動時に `manifest.json` の差分をみて `pokemon.json` / `moves.json` / `items.json` /
 `abilities.json` / `regulations.json` / `usage_stats.json` を同期する。
 

@@ -356,7 +356,7 @@ def main():
     subprocess.run(["git", "commit", "-m", "Data update"], cwd=DATA_DIR)
     if not no_push:
         subprocess.run(["git", "push"], cwd=DATA_DIR)
-        print("\nPushed! GitHub Pagesに数分で反映されます。")
+        print("\nPushed! アプリは main の raw ファイルを読むので、次回起動時に反映されます。")
     else:
         print("\nCommitted (push skipped)")
 
